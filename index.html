@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>梅高新聞時光膠囊館</title>
+  <meta name="description" content="桃園市立楊梅高級中等學校 歷年新聞剪輯 3D 時光膠囊典藏館" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="format-detection" content="telephone=no" />
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="梅高時光膠囊" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <!-- 分享預覽 -->
+  <meta property="og:title" content="梅高新聞時光膠囊館" />
+  <meta property="og:description" content="楊梅高中歷年新聞剪輯 3D 時光膠囊典藏館" />
+  <meta property="og:image" content="icons/icon-512.png" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+      "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <noscript><p class="noscript">本網站需要開啟 JavaScript 與 WebGL 才能顯示 3D 場景。</p></noscript>
+  <div id="stage"></div>
+
+  <header id="topbar">
+    <img src="assets/emblem.jpg" alt="楊梅高中校徽" class="logo" />
+    <div class="brand"><b>梅高新聞時光膠囊館</b><small id="stat"></small></div>
+    <div class="search">
+      <input id="q" type="search" placeholder="搜尋全部剪報：關鍵字或日期" autocomplete="off" />
+      <div id="results"></div>
+    </div>
+    <nav>
+      <button id="btnHome" class="primary" title="回到全景">⌂<span>全景</span></button>
+      <button id="btnTour" title="自動導覽">▶<span>導覽</span></button>
+      <button id="btnSound" title="開啟音效">🔇</button>
+      <button id="btnInstall" title="安裝到裝置" hidden>⤓<span>安裝</span></button>
+      <button id="btnHelp" title="操作說明">?</button>
+    </nav>
+  </header>
+
+  <aside id="panel" aria-live="polite">
+    <button id="pToggle" class="handle" aria-label="展開或收合清單"></button>
+    <div class="ph">
+      <div><small id="pStatus"></small><h2 id="pYear"></h2></div>
+      <button id="pClose" title="關閉膠囊">×</button>
+    </div>
+    <p id="pInfo"></p>
+    <input id="pFilter" type="search" placeholder="篩選本年剪報" />
+    <div class="pager"><button id="prev">‹ 上一頁</button><span id="pageInfo"></span><button id="next">下一頁 ›</button></div>
+    <ol id="pList"></ol>
+  </aside>
+
+  <div id="pdf" class="modal">
+    <div class="box">
+      <header>
+        <div class="t"><small id="pdfDate"></small><h3 id="pdfTitle"></h3></div>
+        <button id="pdfPrev" title="上一則">‹</button>
+        <button id="pdfNext" title="下一則">›</button>
+        <a id="pdfOpen" target="_blank" rel="noopener">新分頁</a>
+        <button id="pdfClose" title="關閉">×</button>
+      </header>
+      <div class="frame"><div class="spinner">剪報載入中…</div><iframe id="pdfFrame" title="新聞剪輯 PDF" allow="autoplay"></iframe></div>
+    </div>
+  </div>
+
+  <div id="help" class="modal">
+    <div class="box small">
+      <h3>操作說明</h3>
+      <ul>
+        <li><b>桌機</b>：左鍵拖曳旋轉、滾輪縮放、右鍵拖曳平移。</li>
+        <li><b>手機</b>：單指旋轉、雙指縮放／平移。</li>
+        <li><b>⌂ 全景</b>：隨時回到整體視角；<b>Esc</b> 可關閉視窗。</li>
+        <li>點<b>膠囊</b>：開蓋並浮出當年的新聞剪輯卡片；點<b>卡片</b>閱讀 PDF。</li>
+        <li><b>橘色鎖環</b>的膠囊是保留給未來 10 年的空膠囊。</li>
+        <li>點<b>人物</b>會說話、揮手；點<b>主播</b>會播報一則舊新聞。</li>
+        <li>點<b>印刷機</b>印號外（報紙會真的掉落堆疊）；點<b>衛星車</b>同步雲端硬碟。</li>
+        <li>點<b>攝影機</b>切換到鏡頭視角；點<b>書架</b>上的合訂本直接開啟該年。</li>
+        <li><b>安裝成 App</b>：電腦／Android 點上方「⤓ 安裝」；iPhone 用 Safari「分享 → 加入主畫面」。</li>
+        <li>網址加上 <code>?year=2019</code> 可直接打開該年的膠囊。</li>
+      </ul>
+      <button data-close class="primary">知道了</button>
+    </div>
+  </div>
+
+  <div id="intro">
+    <div class="card">
+      <img src="assets/emblem.jpg" alt="楊梅高中校徽" />
+      <h1>梅高新聞時光膠囊館</h1>
+      <p class="sub">桃園市立楊梅高級中等學校 · 歷年新聞剪輯典藏</p>
+      <p id="introStat" class="stat">&nbsp;</p>
+      <div class="btns">
+        <button id="enter" class="primary">進入時光館（含音效）</button>
+        <button id="enterMute">靜音進入</button>
+      </div>
+      <p class="hint">拖曳旋轉 · 滾輪／雙指縮放 · 點膠囊開啟當年新聞</p>
+    </div>
+  </div>
+
+  <div id="bubbles"></div>
+  <div id="tip"></div>
+  <div id="caption"></div>
+  <div id="toast"></div>
+  <div id="loading" class="show">載入中…</div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

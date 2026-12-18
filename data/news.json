@@ -1,0 +1,2500 @@
+{
+ "generated": "2026-12-18",
+ "rootFolder": "13BCUSDr706Oahv922mA8EaUQfSoAPxsb",
+ "years": [
+  {
+   "year": 2009,
+   "folderId": "1H7v9OHzlic13IRrYI1k-o0h6nkjGuDzC",
+   "items": [
+    {
+     "id": "19Q3EePhvTN4WX9FHi5W2AlNseX7xY6BM",
+     "name": "2009.06.06_梅高管樂班發表會.pdf",
+     "date": "2009-06-06",
+     "title": "梅高管樂班發表會",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1y4LFGTAHlu_ISeWVvwTuu34ByVhon-8x",
+     "name": "2009.06.26_黃炤穎肌萎卻樂觀.pdf",
+     "date": "2009-06-26",
+     "title": "黃炤穎肌萎卻樂觀",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1L5mzmB14pq-WsgzRGxGX3KYkNn5l-ruV",
+     "name": "2009.07.12_謝孝德／畫家唱將_藝術先鋒.pdf",
+     "date": "2009-07-12",
+     "title": "謝孝德／畫家唱將_藝術先鋒",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1WGrTQ5RrMrC40WvzRkUOVwWG8lh4AOIu",
+     "name": "2009.08.12_桃園縣98年公立高中錄取標準.pdf",
+     "date": "2009-08-12",
+     "title": "桃園縣98年公立高中錄取標準",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1KOJXQUJBQZdlfIhlbzujvvVic6jYtsOL",
+     "name": "2009.10.30_肌萎棋士插管.pdf",
+     "date": "2009-10-30",
+     "title": "肌萎棋士插管",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1wv4Y_ySZ3n1FZdZEnxiHcWDBt-kqTsn4",
+     "name": "2009.10.30_高中職五專放榜.pdf",
+     "date": "2009-10-30",
+     "title": "高中職五專放榜",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1rh-M4Ic1FJqiU0-08YZaGC1gLcMrx_O6",
+     "name": "2009.12.05_四教師獲獎.pdf",
+     "date": "2009-12-05",
+     "title": "四教師獲獎",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1IJdr9MKQKffP-mWgV23MA0HpIxEpR0-X",
+     "name": "2009.12.05_得獎訊息.pdf",
+     "date": "2009-12-05",
+     "title": "得獎訊息",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2010,
+   "folderId": "1yTop_zHk40oa86tRPfiUX98YC32tStEH",
+   "items": [
+    {
+     "id": "1MKvFs-gtRDyY85-heq8UP83paUVRVu_Y",
+     "name": "2010.03.15_梅高繁星14人錄取.pdf",
+     "date": "2010-03-15",
+     "title": "梅高繁星14人錄取",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1IcrM6RmUm6w72Eo_6hErgNBmzWyRY5TV",
+     "name": "2010.04.26_愛的狂瀾_薩克斯風博女兒一笑.pdf",
+     "date": "2010-04-26",
+     "title": "愛的狂瀾_薩克斯風博女兒一笑",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1e6zAAcYNSwGwb8_VRwcK3ltxa1O6Q5nH",
+     "name": "2010.08.11_99年桃竹苗錄取最低分數.pdf",
+     "date": "2010-08-11",
+     "title": "99年桃竹苗錄取最低分數",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1BD3VWw6gY2amS2iB-V2dUKifCyS2-2_W",
+     "name": "2010.09.11_梅高師生出書_邀你認識陂塘.pdf",
+     "date": "2010-09-11",
+     "title": "梅高師生出書_邀你認識陂塘",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1545OmFmvPtCPkXhTI6C2RNXkitgSbkYO",
+     "name": "2010.10.17_陳如懿_樂鑽研蜘蛛_志讀生物系.pdf",
+     "date": "2010-10-17",
+     "title": "陳如懿_樂鑽研蜘蛛_志讀生物系",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1CgSkEOgLAjPnxU5O3wowbUZ4LAdvNkxx",
+     "name": "2010.11.17_閱讀心得_楊梅高中寫得讚.pdf",
+     "date": "2010-11-17",
+     "title": "閱讀心得_楊梅高中寫得讚",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1lT2xc9XV66zKUSrNbBxNI_Zt6zb7h1bL",
+     "name": "2010.12.04_管樂嘉年華.pdf",
+     "date": "2010-12-04",
+     "title": "管樂嘉年華",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1mGMWTSf1WQ_Uwv3SPxMdYD5wyCSAPIcH",
+     "name": "2010.12.16_紅面棋王要來_插管肌萎棋士笑了.pdf",
+     "date": "2010-12-16",
+     "title": "紅面棋王要來_插管肌萎棋士笑了",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Jll4kKrcrEXwv3eeUgpZU4TerRncxXoQ",
+     "name": "2010.12.19_王詩淇當選公益天使.pdf",
+     "date": "2010-12-19",
+     "title": "王詩淇當選公益天使",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "18hUDDe0yQL3wUrJrDetomGLHkDEPA28F",
+     "name": "2010.12.20_桃園美少女選拔.pdf",
+     "date": "2010-12-20",
+     "title": "桃園美少女選拔",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2011,
+   "folderId": "1jyvYdLrkJoFNKbyArtz4BAgOrUWwavLM",
+   "items": [
+    {
+     "id": "1A9fQrf4-e5U7G-JOBvUwEIziEuAIg1TR",
+     "name": "2011.01.28_小棋士黃紹傑考學測1.pdf",
+     "date": "2011-01-28",
+     "title": "小棋士黃紹傑考學測1",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1P6j9YGCBt0aWvb-sRvsc9cogpG5ejV8P",
+     "name": "2011.01.28_小棋士黃紹傑考學測2.pdf",
+     "date": "2011-01-28",
+     "title": "小棋士黃紹傑考學測2",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "11Iqniuwd1TINkVNGkZHcora6uZsr2lVD",
+     "name": "2011.03.06_林桂鳳_鼓勵學生多閱讀.pdf",
+     "date": "2011-03-06",
+     "title": "林桂鳳_鼓勵學生多閱讀",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1TZYKhKI7gIHyobjGMZoi6YPk0QHSMfdV",
+     "name": "2011.04.06_拯救陂塘生態_復育瀕危植物.pdf",
+     "date": "2011-04-06",
+     "title": "拯救陂塘生態_復育瀕危植物",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1oNkCT2L7stu3Gazu78ZBOx40I-C51_0K",
+     "name": "2011.04.12_楊梅客家合唱團_20日花博獻藝.pdf",
+     "date": "2011-04-12",
+     "title": "楊梅客家合唱團_20日花博獻藝",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1RBSQAjtUi6zP-SnjsqJ4pvb5aSxT6uGw",
+     "name": "2011.04.19_肌萎黃紹傑_含淚謝6恩師.pdf",
+     "date": "2011-04-19",
+     "title": "肌萎黃紹傑_含淚謝6恩師",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1g7Xd7lHc0AnFmnGUNW6NdmTqqsSGCUum",
+     "name": "2011.12.30_楊梅高中把陂塘變生態園.pdf",
+     "date": "2011-12-30",
+     "title": "楊梅高中把陂塘變生態園",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2012,
+   "folderId": "1z02G8JXxK8QK2flatzsr3Jjl-Vq9ArVq",
+   "items": [
+    {
+     "id": "1wH3hba5I3zc_k9Vo-TSn36c3c_OGlh3k",
+     "name": "2012.01.27_女學生呼救_「義勇哥」公車擒狼.pdf",
+     "date": "2012-01-27",
+     "title": "女學生呼救_「義勇哥」公車擒狼",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1z_A0kCY6QA478v7NNILrWYL-eoq8O_XQ",
+     "name": "2012.01.27_女學生遭鹹豬手_「義勇哥」公車擒狼.pdf",
+     "date": "2012-01-27",
+     "title": "女學生遭鹹豬手_「義勇哥」公車擒狼",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "19afIm_FNKgBJgLSRqxVTpTKRcN7cWFiF",
+     "name": "2012.05.01_父母阻交男友_高一女跳樓自殺(聯合報).pdf",
+     "date": "2012-05-01",
+     "title": "父母阻交男友_高一女跳樓自殺(聯合報)",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1SXBMsVTRqeebYnTwR9rC5kbujMcVdZnJ",
+     "name": "2012.05.01_父母阻交男友_高一女跳樓自殺.pdf",
+     "date": "2012-05-01",
+     "title": "父母阻交男友_高一女跳樓自殺",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1KQucrsI_tyl11YuZ2oqRPpmpAIqjmSjp",
+     "name": "2012.05.27_書包留校在家燒炭_教官通知家長救回學生命.pdf",
+     "date": "2012-05-27",
+     "title": "書包留校在家燒炭_教官通知家長救回學生命",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Snbj0BWpZQwTFD7Qjl2rTcUgU28jvlIb",
+     "name": "2012.08.07_指考放榜_楊梅高中今年表現亮眼.pdf",
+     "date": "2012-08-07",
+     "title": "指考放榜_楊梅高中今年表現亮眼",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1rG6cmV9hgy6rRq_wkaUQWWRszS9qn88N",
+     "name": "2012.08.15_擠時間考佳績_梅高女儀復活.pdf",
+     "date": "2012-08-15",
+     "title": "擠時間考佳績_梅高女儀復活",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1nNt-qUr-aQdwpVwVMHSlEisyuvxcJfGk",
+     "name": "2012.08.15_楊梅高中教學大樓動土.pdf",
+     "date": "2012-08-15",
+     "title": "楊梅高中教學大樓動土",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1dbAVDwSiqtF2Fy0qiOlgpF9otBmIiYeA",
+     "name": "2012.08.15_楊梅高中教學大樓動土_規劃大型演藝廳.pdf",
+     "date": "2012-08-15",
+     "title": "楊梅高中教學大樓動土_規劃大型演藝廳",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1NepVnpmVEvJQSIpWpDecpCIAXX6iCFZ4",
+     "name": "2012.12.08_梅高張昌祺獲獎_保送科大.pdf",
+     "date": "2012-12-08",
+     "title": "梅高張昌祺獲獎_保送科大",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "folderId": "1U3aBSpCSYSY2zFXdDBPKS01ARxW5n1_0",
+   "items": [
+    {
+     "id": "1Cuex4rKZhB7ZYXqlnfcd2q--g16cFdLT",
+     "name": "2013.02.20_梅高開96.4％_國中薦送」嘉惠南桃學子.pdf",
+     "date": "2013-02-20",
+     "title": "梅高開96.4％_國中薦送」嘉惠南桃學子",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1IsfvWk6Mw7NtJJ_smiirwhGpELkSerhi",
+     "name": "2013.02.20_落實就近入學_桃園7縣立高中免試比率近8成2.pdf",
+     "date": "2013-02-20",
+     "title": "落實就近入學_桃園7縣立高中免試比率近8成2",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1bRceDXEthM1elr7hyvrNX1qoJbpIYgik",
+     "name": "2013.02.27_「義勇哥」公車擒狼_桃園縣長表揚.pdf",
+     "date": "2013-02-27",
+     "title": "「義勇哥」公車擒狼_桃園縣長表揚",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1XzTH6-glkNwAPn2YwAj-JDl6RzwjGmSJ",
+     "name": "2013.02.27_高中生公車上擒狼擒狼_獲吳志揚親自表揚.pdf",
+     "date": "2013-02-27",
+     "title": "高中生公車上擒狼擒狼_獲吳志揚親自表揚",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "11fMmLKZ3G_kJrG3CQ2lr28otAoEKvoWs",
+     "name": "2013.02.28_勇擒公車狼_梅高丁鵬仁受表揚.pdf",
+     "date": "2013-02-28",
+     "title": "勇擒公車狼_梅高丁鵬仁受表揚",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "12eMnUofgJ_qDY5uiDu0vMz82SonUiq5D",
+     "name": "2013.05.10_楊梅高中科展數學科獲特優.pdf",
+     "date": "2013-05-10",
+     "title": "楊梅高中科展數學科獲特優",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1IhMPhEFNVwH2m9LGYnEHZagPFyC66od0",
+     "name": "2013.05.10_楊梅高中科展特優_爽勝強敵.pdf",
+     "date": "2013-05-10",
+     "title": "楊梅高中科展特優_爽勝強敵",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1k-ksyr5ZVYIyEZMk2GcJ05ihuXIH0cBd",
+     "name": "2013.06.01_兩度赴美念書_溫楚博多益拿965分.pdf",
+     "date": "2013-06-01",
+     "title": "兩度赴美念書_溫楚博多益拿965分",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1rZWirKYx0_Wfn3yGoM1Cf_XKj7vSfeYw",
+     "name": "2013.06.08_從小苦練彈壞兩把古箏_高二生出國比賽.pdf",
+     "date": "2013-06-08",
+     "title": "從小苦練彈壞兩把古箏_高二生出國比賽",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1XrnG8k8VTIOsixX8xXC8SOBqXPISnfq3",
+     "name": "2013.06.08_楊梅高中古箏奪金_張雯婷了得.pdf",
+     "date": "2013-06-08",
+     "title": "楊梅高中古箏奪金_張雯婷了得",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2014,
+   "folderId": "1HbmZXo2x6ZlHL3ELfOkhNfbO5fodl8rb",
+   "items": [
+    {
+     "id": "1OyrdLmNiKFK0UIwRewqoLMoEoKS6aLqk",
+     "name": "2014.03.12_他們，沒讀明星校_ 繁星更亮眼.pdf",
+     "date": "2014-03-12",
+     "title": "他們，沒讀明星校_ 繁星更亮眼",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1K-8DUjnefayxBQuX1y_zA0KyEQk9QXLM",
+     "name": "2014.03.12_他們，沒讀明星校_ 繁星更亮眼.pdf",
+     "date": "2014-03-12",
+     "title": "他們，沒讀明星校_ 繁星更亮眼",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1CqayUI-HkApcRuL9Sss3OueQBLQCLmb1",
+     "name": "2014.03.26_專訪桃園縣楊梅高中_林桂鳳校長.pdf",
+     "date": "2014-03-26",
+     "title": "專訪桃園縣楊梅高中_林桂鳳校長",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1k6o_Ps83zUQOyChBtEQoY_YMx10XrEan",
+     "name": "2014.03.26_專訪桃園縣楊梅高中_林桂鳳校長.pdf",
+     "date": "2014-03-26",
+     "title": "專訪桃園縣楊梅高中_林桂鳳校長",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2015,
+   "folderId": "16NkEPUzHTIbP1iWF_Yca5LUFW38PLjQw",
+   "items": []
+  },
+  {
+   "year": 2016,
+   "folderId": "1ntOtQEkZcp62WERWlUM8p9H_1CT-7DXC",
+   "items": [
+    {
+     "id": "1IA2_n_CB4fwsezvO5df7i-sj4vjEz7t4",
+     "name": "2016.08.27_推骨牌_玩科學_16支隊伍拚巧思創意.pdf",
+     "date": "2016-08-27",
+     "title": "推骨牌_玩科學_16支隊伍拚巧思創意",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ZhsyGAO63Dn8v_ar__FAroQPxWYQbBG3",
+     "name": "2016.11.16_「球隊靠山」_中正教練像流氓又像爸爸.pdf",
+     "date": "2016-11-16",
+     "title": "「球隊靠山」_中正教練像流氓又像爸爸",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1g3ZXks2bGw2RiQxQAY1cOQKHFf8x3J8V",
+     "name": "2016.11.24_「棒球沒有速成」明倫比賽中學經驗.pdf",
+     "date": "2016-11-24",
+     "title": "「棒球沒有速成」明倫比賽中學經驗",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1mUdyRqBc3j6tAMBW5Rh5qqG6N8hZYopC",
+     "name": "2016.12.02_桃竹苗12所大學校院_共創教學卓越新典範.pdf",
+     "date": "2016-12-02",
+     "title": "桃竹苗12所大學校院_共創教學卓越新典範",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1XXveEqNU8FUJBO8w72MZiwpang52gabR",
+     "name": "2016.12.03_兩岸四地學生書法比賽_台灣52位獲獎_最小10歲.pdf",
+     "date": "2016-12-03",
+     "title": "兩岸四地學生書法比賽_台灣52位獲獎_最小10歲",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1TqYUX-qYAoCDgSiVj22VkNedSyjpvOjS",
+     "name": "2016.12.08_中職回饋列車前進桃園_四球星不只教球還帶心.pdf",
+     "date": "2016-12-08",
+     "title": "中職回饋列車前進桃園_四球星不只教球還帶心",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "15GjJVZ8Nn39BMCXN8vzrmgficU-7V7Rd",
+     "name": "2016.12.08_回饋列車前進桃園_球星不只教球還帶心.pdf",
+     "date": "2016-12-08",
+     "title": "回饋列車前進桃園_球星不只教球還帶心",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "folderId": "1FVJCs48lMMjzz9QOmyrtyjDJbSvXNxi1",
+   "items": [
+    {
+     "id": "1pRka3RCMA7Qx-Kli1Yq699ierSS1UK9R",
+     "name": "2017.01.06_桃園試模擬志願選填_週日中午開放查詢.pdf",
+     "date": "2017-01-06",
+     "title": "桃園試模擬志願選填_週日中午開放查詢",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1M_r0N76iVEX0lLaVYER7GsXn-xtPF55x",
+     "name": "2017.01.06_桃連區免試入學 模擬選填8日開始.pdf",
+     "date": "2017-01-06",
+     "title": "桃連區免試入學 模擬選填8日開始",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ZwnfO1arc446R9t9WLfvc74oktYPKfxp",
+     "name": "2017.01.07_桃園模擬會考 明中午起試選填志願.pdf",
+     "date": "2017-01-07",
+     "title": "桃園模擬會考 明中午起試選填志願",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1zFbKiXySmtZKfXxOg_dWNeQiq6pE6Qoz",
+     "name": "2017.01.20_學測國文／作文「關於經驗的N種思考」_考生認為好發揮.pdf",
+     "date": "2017-01-20",
+     "title": "學測國文／作文「關於經驗的N種思考」_考生認為好發揮",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "132hAOfxJuTs6P_1tWpw3DQmwEUR64U2w",
+     "name": "2017.01.20_學測國文／考題題幹長_多數考生：難度適中.pdf",
+     "date": "2017-01-20",
+     "title": "學測國文／考題題幹長_多數考生：難度適中",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1XcL5CRPDYSFq1sjav0PoJHZtjOY9qR8d",
+     "name": "2017.02.05_大學考招最理想方案_全台高中：讓我們好好教孩子.pdf",
+     "date": "2017-02-05",
+     "title": "大學考招最理想方案_全台高中：讓我們好好教孩子",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1YVKwocjC3ACFfzOu42ojJANzMA6rxqBQ",
+     "name": "2017.02.05_市府斥資1億_打造富岡地景藝術區.pdf",
+     "date": "2017-02-05",
+     "title": "市府斥資1億_打造富岡地景藝術區",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1jHjoJXIqW2G2fQN08sl_yhySVtdpJU3s",
+     "name": "2017.02.06_高中版的大學考招方案_連署完整名單.pdf",
+     "date": "2017-02-06",
+     "title": "高中版的大學考招方案_連署完整名單",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1XU2cGO0yBviDhDEFMjYK8LEIDLr4hu8P",
+     "name": "2017.02.08_桃園9所「國立」高中職_衝明年達標改「市立」.pdf",
+     "date": "2017-02-08",
+     "title": "桃園9所「國立」高中職_衝明年達標改「市立」",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "18GyUksvKTJ-QPxnHk-9ND_lesb9qHTfd",
+     "name": "2017.02.25_楊梅》有台北赤蛙 「高榮野保區」推生態教育.pdf",
+     "date": "2017-02-25",
+     "title": "楊梅》有台北赤蛙 「高榮野保區」推生態教育",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1hiYPzqtfQY70e4x86lb4FJ7UQtgYgmZj",
+     "name": "2017.03.07_楊梅高中繁星錄取全國第六_社區高中一樣成就夢想.pdf",
+     "date": "2017-03-07",
+     "title": "楊梅高中繁星錄取全國第六_社區高中一樣成就夢想",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1WtUMzs9KnzpE6oIew8WMzcvxLg9qlmuQ",
+     "name": "2017.03.07_社區高中表現亮眼_繁星錄取人數前10校名單看這.pdf",
+     "date": "2017-03-07",
+     "title": "社區高中表現亮眼_繁星錄取人數前10校名單看這",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1dh3bgmhv-uix4DK3ddJPp13UlQsTZiLe",
+     "name": "2017.03.08_市立高中_成績大躍進.pdf",
+     "date": "2017-03-08",
+     "title": "市立高中_成績大躍進",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1iz1w-cNyymq_0uA-oe2BFgHwBcaagmPw",
+     "name": "2017.03.08_社區高中能上頂大_繁星錄取人數前10有9所是在地學校.pdf",
+     "date": "2017-03-08",
+     "title": "社區高中能上頂大_繁星錄取人數前10有9所是在地學校",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1x2taoovyrkRm7L-jKAxQyKC9QVT2LZhp",
+     "name": "2017.03.08_繁星放榜_桃園4高中擠進全國前10.pdf",
+     "date": "2017-03-08",
+     "title": "繁星放榜_桃園4高中擠進全國前10",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1F7DdZmejAdT_UyuVEMD0fcIQV2Lce-r9",
+     "name": "2017.04.18_楊梅高中「萬歲趴」_66、76級畢業同學會再續緣.pdf",
+     "date": "2017-04-18",
+     "title": "楊梅高中「萬歲趴」_66、76級畢業同學會再續緣",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1aZx6kGG5JekR0h0BTsMhDqBA46glbC8d",
+     "name": "2017.04.23_桃園9高中職_明年元旦改市立.pdf",
+     "date": "2017-04-23",
+     "title": "桃園9高中職_明年元旦改市立",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1SQiijacgCr2Gs_jC_CmPfWLShTEye-zx",
+     "name": "2017.06.05_高校生制服走秀_中平商圈封街決戰.pdf",
+     "date": "2017-06-05",
+     "title": "高校生制服走秀_中平商圈封街決戰",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ZuiMaORB2DHrIfmop7eS_8JH8nEKlSGg",
+     "name": "2017.06.08_楊梅高中傑出校友講演_鼓勵學弟妹奮發向上.pdf",
+     "date": "2017-06-08",
+     "title": "楊梅高中傑出校友講演_鼓勵學弟妹奮發向上",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1HLhddVSf3jAq_9412vpskwFHLSy81Rbm",
+     "name": "2017.06.19_志願「填好填滿」！桃連區免試招生比報名多上千名額.pdf",
+     "date": "2017-06-19",
+     "title": "志願「填好填滿」！桃連區免試招生比報名多上千名額",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1VjfYHjEZ4-rwsVfshPP6Pe4rqIsvWeja",
+     "name": "2017.07.10_為治安奉獻心力_街頭戰警考取警大.pdf",
+     "date": "2017-07-10",
+     "title": "為治安奉獻心力_街頭戰警考取警大",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1_4iWHqov1Q9cpV8A_SirqtSZp5tZpLjd",
+     "name": "2017.07.11_免試放榜 桃14生捨明星高中就近選市高.pdf",
+     "date": "2017-07-11",
+     "title": "免試放榜 桃14生捨明星高中就近選市高",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1uIH04er3KwLT-s6gSh3SOu8oLlix8Rz2",
+     "name": "2017.07.12_免試放榜 5A學生_18名讀市高4人選職校.pdf",
+     "date": "2017-07-12",
+     "title": "免試放榜 5A學生_18名讀市高4人選職校",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1cHdq8DzH2u1PP94eN-7fFOxC91h6eB57",
+     "name": "2017.07.30_桃園多所國高、市高校長 8月1日大調動.pdf",
+     "date": "2017-07-30",
+     "title": "桃園多所國高、市高校長 8月1日大調動",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ZiPMa_lKd72v7Jtyj861RTG0EwEO0Zhd",
+     "name": "2017.07.30_桃園市國立、市立高中校長 8月1日大調動.pdf",
+     "date": "2017-07-30",
+     "title": "桃園市國立、市立高中校長 8月1日大調動",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1aN03L3RJQOVVReUyeL-LKrJXANzWdmLX",
+     "name": "2017.08.01_桃園9所國立高中職 _明年確定改市立.pdf",
+     "date": "2017-08-01",
+     "title": "桃園9所國立高中職 _明年確定改市立",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1iwXYjR4fOpGmHNJiGwV9MyWwLG7WCpFX",
+     "name": "2017.08.04_桃園多所國高、市高校長 8月1日大調動.pdf",
+     "date": "2017-08-04",
+     "title": "桃園多所國高、市高校長 8月1日大調動",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Klo95yPjsluniMV9gRMPRx3w7wXng_Oh",
+     "name": "2017.08.23_西門町疾風快閃活動_歡慶九三_榮耀奮起.pdf",
+     "date": "2017-08-23",
+     "title": "西門町疾風快閃活動_歡慶九三_榮耀奮起",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "13BFwAQaCrqXAfTMEkKKfXIlmqkMsYQ3y",
+     "name": "2017.08.24_思源科學創意總決賽明登場.pdf",
+     "date": "2017-08-24",
+     "title": "思源科學創意總決賽明登場",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1aUGAlWVT3aBecFgtCmaRvAOPlhNcsv4i",
+     "name": "2017.08.28「鯽仔魚卜娶某」保育魚兒原住民_守護桃園千塘景色.pdf",
+     "date": "2017-08-28",
+     "title": "「鯽仔魚卜娶某」保育魚兒原住民_守護桃園千塘景色",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1iqG9zN-lbzOdOwD-xFQy2paZi6Yf-brM",
+     "name": "2017.08.30_思源科學創意大賽 高中生拚默契百分百.pdf",
+     "date": "2017-08-30",
+     "title": "思源科學創意大賽 高中生拚默契百分百",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1fX_SAxS2rTvOUi1TdciUtzrSBlu2pmIp",
+     "name": "2017.08.30_想演，他們是學生演員.pdf",
+     "date": "2017-08-30",
+     "title": "想演，他們是學生演員",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "148Ohj6vJbtDTDRipgPQyb2qft8WFF7l_",
+     "name": "2017.09.28_「至少1200隻裸胸鯙」籲守藻礁_中研院駁中油大潭「生態不佳」說.pdf",
+     "date": "2017-09-28",
+     "title": "「至少1200隻裸胸鯙」籲守藻礁_中研院駁中油大潭「生態不佳」說",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1BeF1QywI5nKj43TE7VQz3FdO7oFY679-",
+     "name": "2017.11.13_遇亂流不慌張　磐石林勁宇先發飆7K.pdf",
+     "date": "2017-11-13",
+     "title": "遇亂流不慌張　磐石林勁宇先發飆7K",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1aN_7ylVub5pnDlk9fm5kQE5Hk4HdP2eY",
+     "name": "2017.11.18_桃園青年國際參與成果博覽會_鄭市長：為青年的夢想裝上翅膀.pdf",
+     "date": "2017-11-18",
+     "title": "桃園青年國際參與成果博覽會_鄭市長：為青年的夢想裝上翅膀",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1V31zwkx9Nx8HfcghvF7IvVhcNpbnvjE7",
+     "name": "2017.12.09_上千高中職生路跑闖關轉大人_鄭文燦：成年是一種約定.pdf",
+     "date": "2017-12-09",
+     "title": "上千高中職生路跑闖關轉大人_鄭文燦：成年是一種約定",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "16F9xs8NOOIFDNn31ko4k-jm_oCNcsBcu",
+     "name": "2017.12.09_轉大人！ 成年禮路跑千人闖關.pdf",
+     "date": "2017-12-09",
+     "title": "轉大人！ 成年禮路跑千人闖關",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ULEKehTo6hN5upsA2tSGvI-ZzQc6O2W-",
+     "name": "2017.12.10_桃市成年禮活動_千名學子風雨中「勇闖桃城‧轉大人」.pdf",
+     "date": "2017-12-10",
+     "title": "桃市成年禮活動_千名學子風雨中「勇闖桃城‧轉大人」",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1RhOKKW2jbrZ6Rt4xCTUEXYa6yAR6t9ja",
+     "name": "2017.12.27_歷史一刻！桃園9所高中職 國立改市立.pdf",
+     "date": "2017-12-27",
+     "title": "歷史一刻！桃園9所高中職 國立改市立",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1YWCaUVzwXG-KJ4huf-PmBOVYjZEGaVq4",
+     "name": "2017.12.28_元旦起桃園9高中職「國立改市立」_六都剩台南「錢喬不攏」.pdf",
+     "date": "2017-12-28",
+     "title": "元旦起桃園9高中職「國立改市立」_六都剩台南「錢喬不攏」",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1yaLNl_1Kd1tRyw1HvsXKUpSrJ8eWcCV4",
+     "name": "2017.12.29_桃市九所國立高中職改隸市立_武陵校長林清波慷慨陳詞.pdf",
+     "date": "2017-12-29",
+     "title": "桃市九所國立高中職改隸市立_武陵校長林清波慷慨陳詞",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1fhzhvuj_6kV0bWBf2vQlyAAF5W01Qqln",
+     "name": "2017.12.30_25所國私立高中_1月1起改市立.pdf",
+     "date": "2017-12-30",
+     "title": "25所國私立高中_1月1起改市立",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1_neDdxkVgAgOW_MkwGuVYnzI-ZbibDU3",
+     "name": "2017.12.30_桃園國立高中職改市立_9校掛牌.pdf",
+     "date": "2017-12-30",
+     "title": "桃園國立高中職改市立_9校掛牌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1O-OAnkofV0ow47J9-ibaTeIipEL3u_B8",
+     "name": "2017.12.30_桃園市9所國立高中職_自107年1月1日起改隸市立高中.pdf",
+     "date": "2017-12-30",
+     "title": "桃園市9所國立高中職_自107年1月1日起改隸市立高中",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "folderId": "1XoJOuajrslxqsfHysBs_h6_BK0QYlW80",
+   "items": [
+    {
+     "id": "1RWIQgGrOF5Ce36iQN5xMCPr6gKRs4uUI",
+     "name": "2018.01.18_資源到位_高職也有明星相.pdf",
+     "date": "2018-01-18",
+     "title": "資源到位_高職也有明星相",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1KI_hvyUWr5pKPqiUKrgHZcugAzUgEL_g",
+     "name": "2018.01.18_頂尖高中計畫_教局鎖定4校發展.pdf",
+     "date": "2018-01-18",
+     "title": "頂尖高中計畫_教局鎖定4校發展",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1KzesnjrFVQSU7-HTdg9XzRQb-3wqjloO",
+     "name": "2018.02.05_陸軍專科桃園招生研討會_邀150餘位各界代表與會.pdf",
+     "date": "2018-02-05",
+     "title": "陸軍專科桃園招生研討會_邀150餘位各界代表與會",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ZqZ_X84gyEi6iP1bPGh-TteioVHKTror",
+     "name": "2018.02.24_會考5A就近讀南崁_張晏榕學測66級分.pdf",
+     "date": "2018-02-24",
+     "title": "會考5A就近讀南崁_張晏榕學測66級分",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1IBesrWZZUmJd0QB7WlcryzAjVaG1xJYJ",
+     "name": "2018.03.14_大學繁星放榜_桃園市高中錄取率近6成.pdf",
+     "date": "2018-03-14",
+     "title": "大學繁星放榜_桃園市高中錄取率近6成",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Vja7KQyLaxo70UKsqHdY2RAaEorPe47I",
+     "name": "2018.04.27_「旅行青蛙」好紅！殊不知蛙蛙瀕臨棲地危機.pdf",
+     "date": "2018-04-27",
+     "title": "「旅行青蛙」好紅！殊不知蛙蛙瀕臨棲地危機",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Ta3HBpLRec-nGzqReuSdgw90MYqhPJKe",
+     "name": "2018.04.27_拯救瀕危青蛙日_動物園舉辦潮蛙旅行趣.pdf",
+     "date": "2018-04-27",
+     "title": "拯救瀕危青蛙日_動物園舉辦潮蛙旅行趣",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1JQV19k7OydLCc9CXXJq0bV-0B1FIlGUp",
+     "name": "2018.04.27_響應拯救瀕危青蛙日！楊梅高中生跨域體驗當3天「旅蛙」.pdf",
+     "date": "2018-04-27",
+     "title": "響應拯救瀕危青蛙日！楊梅高中生跨域體驗當3天「旅蛙」",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "11DXo2D17O6XXRALAEjovgQCCy8bl1U8w",
+     "name": "2018.05.16_三項青年政策僅一項完成_議員促鄭文燦履行競選承諾.pdf",
+     "date": "2018-05-16",
+     "title": "三項青年政策僅一項完成_議員促鄭文燦履行競選承諾",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "15__frCxb5GgmSGJKhXGsB9JmOigmxnvz",
+     "name": "2018.05.26_全國柔道錦標賽熱烈開打_楊梅國中勇奪4面金牌.pdf",
+     "date": "2018-05-26",
+     "title": "全國柔道錦標賽熱烈開打_楊梅國中勇奪4面金牌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1vp0uWpfm8LMSv75nXq54fF_YLaR8nH4M",
+     "name": "2018.05.27_「梅岡70 迎曦御風_ 楊梅高中師生表現卓越.pdf",
+     "date": "2018-05-27",
+     "title": "「梅岡70 迎曦御風_ 楊梅高中師生表現卓越",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1qCc6wEqI-4qattgUidjmU_cnh_L3V-wZ",
+     "name": "2018.06.01_楊梅高中畢業典禮_鄭文燦期勉追求更遠大前程.pdf",
+     "date": "2018-06-01",
+     "title": "楊梅高中畢業典禮_鄭文燦期勉追求更遠大前程",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Jdbec5EqvApR7zrPsc8he59MCQlP5htz",
+     "name": "2018.06.01_鄭文燦：期勉畢業生創造人生的劇本.pdf",
+     "date": "2018-06-01",
+     "title": "鄭文燦：期勉畢業生創造人生的劇本",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1bPLct-FWCR3JfPiQ9nwbWUTP2IJxHP3P",
+     "name": "2018.06.02_9高中改市立_鄭文燦：預算不縮水.pdf",
+     "date": "2018-06-02",
+     "title": "9高中改市立_鄭文燦：預算不縮水",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1thfgDU-EHfzltJ7HGgZR3KZOHkzY9S-z",
+     "name": "2018.06.14_桃園市擴大加碼市高5Ａ生入學_60萬獎學金添競爭力.pdf",
+     "date": "2018-06-14",
+     "title": "桃園市擴大加碼市高5Ａ生入學_60萬獎學金添競爭力",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1t7fd5icavFLIX3Y2D9E0I9cTrRB4PfOs",
+     "name": "2018.07.11_桃園有八成三考生_第一志願序錄取.pdf",
+     "date": "2018-07-11",
+     "title": "桃園有八成三考生_第一志願序錄取",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1KqeyRt3O5F8fuGMQFIpYO7aj2iy-CeUn",
+     "name": "2018.08.02_國際少年運動會耶路撒冷開打_桃市柔道隊獲1金3銀1銅.pdf",
+     "date": "2018-08-02",
+     "title": "國際少年運動會耶路撒冷開打_桃市柔道隊獲1金3銀1銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "14JKIywY1LPsOzUuHrdbnOUylogo8Na_A",
+     "name": "2018.08.04_廣源慈善基金會徵樂於分享志工_創業築夢×教學相長.pdf",
+     "date": "2018-08-04",
+     "title": "廣源慈善基金會徵樂於分享志工_創業築夢×教學相長",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1KRwr6BQYT15AJL539tWfIzXVgPeafTAH",
+     "name": "2018.08.21_李家興：要求桃園市財政開源節流_避免為達執行率把錢燒光.pdf",
+     "date": "2018-08-21",
+     "title": "李家興：要求桃園市財政開源節流_避免為達執行率把錢燒光",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "12c0dmVkR3ozPAt2re_tGHCaluaOSoNTQ",
+     "name": "2018.08.27_桃市大同國小及楊梅國中柔道隊_受邀參加宮崎縣柔道錦標賽.pdf",
+     "date": "2018-08-27",
+     "title": "桃市大同國小及楊梅國中柔道隊_受邀參加宮崎縣柔道錦標賽",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Lrx4NSrLdhR3ZefGsvtmYACHYk3JMBHE",
+     "name": "2018.09.04_幸福月夜齊聚楊梅慶中秋_聽音樂抽家電.pdf",
+     "date": "2018-09-04",
+     "title": "幸福月夜齊聚楊梅慶中秋_聽音樂抽家電",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1x344ZqchGbqRg7tSKOx0dY49WQCrL_2p",
+     "name": "2018.09.30_中信盃黑豹旗／10月13日平鎮對決楊梅　全台13支新隊伍參戰.pdf",
+     "date": "2018-09-30",
+     "title": "中信盃黑豹旗／10月13日平鎮對決楊梅　全台13支新隊伍參戰",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1aH44QDr51_xhrvnWCnv7YTa_xI7003so",
+     "name": "2018.09.30_中信盃黑豹旗／「四強籤王」獎落誰家　東山成軍首戰興大附農.pdf",
+     "date": "2018-09-30",
+     "title": "中信盃黑豹旗／「四強籤王」獎落誰家　東山成軍首戰興大附農",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1vc6qNI2gJXmdjeZYUtf7f_JBIByddori",
+     "name": "2018.09.30_中信盃黑豹旗／抽中「絕望籤王」對平鎮　楊梅高中：啊！完蛋！.pdf",
+     "date": "2018-09-30",
+     "title": "中信盃黑豹旗／抽中「絕望籤王」對平鎮　楊梅高中：啊！完蛋！",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1faDa1i6qxfBKd1qTu8esvfP0lVMznonb",
+     "name": "2018.09.30_中信盃黑豹旗／第6屆賽事13日開戰 「籤王」楊梅開幕戰碰平鎮.pdf",
+     "date": "2018-09-30",
+     "title": "中信盃黑豹旗／第6屆賽事13日開戰 「籤王」楊梅開幕戰碰平鎮",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "12Nb9CpoAtlVpGvxMXxkzFfISZzJYlRXv",
+     "name": "2018.10.01_中信台版甲子園開打 再添離島生力軍.pdf",
+     "date": "2018-10-01",
+     "title": "中信台版甲子園開打 再添離島生力軍",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1eaSPQW5pBnFFeW1besqCg2uLxjtaQkNt",
+     "name": "2018.10.01_黑豹旗10.13開打 蘭嶼高中首次參賽.pdf",
+     "date": "2018-10-01",
+     "title": "黑豹旗10.13開打 蘭嶼高中首次參賽",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "16V32gGxCL49h6VZ77lvRze4ecnA3ezDu",
+     "name": "2018.10.09_桃園「張老師」與桃園大興扶輪社共同呼籲：今天起做自己情緒的主人吧！.pdf",
+     "date": "2018-10-09",
+     "title": "桃園「張老師」與桃園大興扶輪社共同呼籲：今天起做自己情緒的主人吧！",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1I59GUyFIaE3kRLvB4619-fpfaY0vG01s",
+     "name": "2018.10.10_中信盃黑豹旗／比賽場地分布狀況　預賽天母進行29場.pdf",
+     "date": "2018-10-10",
+     "title": "中信盃黑豹旗／比賽場地分布狀況　預賽天母進行29場",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1vbyxspVjco2ueqjbCD47iHyQ7gkeoOI_",
+     "name": "2018.10.13_中信盃黑豹旗／小學5年曲棍球經驗　楊梅周子勤：明年再抽平鎮.pdf",
+     "date": "2018-10-13",
+     "title": "中信盃黑豹旗／小學5年曲棍球經驗　楊梅周子勤：明年再抽平鎮",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1tNuby3wZ4JNMBqF806bj8r98MRImL1SC",
+     "name": "2018.10.13_中信盃黑豹旗／楊梅葉弘祺盜壘阻殺驚艷　平鎮教練：6屆首遇.pdf",
+     "date": "2018-10-13",
+     "title": "中信盃黑豹旗／楊梅葉弘祺盜壘阻殺驚艷　平鎮教練：6屆首遇",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "11WyahRmOJ9UtiEvXNqUlKWq8N9EXOolN",
+     "name": "2018.10.13_台灣甲子園黑豹旗青棒賽開幕　197隊參賽.pdf",
+     "date": "2018-10-13",
+     "title": "台灣甲子園黑豹旗青棒賽開幕　197隊參賽",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1GbjXP7ubBuKFUtWR2C9uLIuDb-y0YFwm",
+     "name": "2018.10.13_圖輯／黑豹旗開幕戰 平鎮高中狂轟20分提前結束比賽.pdf",
+     "date": "2018-10-13",
+     "title": "圖輯／黑豹旗開幕戰 平鎮高中狂轟20分提前結束比賽",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Y-PUKkL-Vw8ktwCTh9Ph426UR5SUfGB8",
+     "name": "2018.10.13_迎戰平鎮高中 楊梅高中捕手葉弘祺阻殺成功 (圖).pdf",
+     "date": "2018-10-13",
+     "title": "迎戰平鎮高中 楊梅高中捕手葉弘祺阻殺成功 (圖)",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1X2Rgs8cTM3Ck7RX2roAkivyn-u2X7twz",
+     "name": "2018.10.13_黑豹旗／楊梅0：20輸平鎮 葉弘祺敲安又秀阻殺.pdf",
+     "date": "2018-10-13",
+     "title": "黑豹旗／楊梅0：20輸平鎮 葉弘祺敲安又秀阻殺",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Rvdoxu6mIKcJo2KCb35ZVDPLQGcdje_r",
+     "name": "2018.10.14_中國信託力挺臺灣棒運　將邀年輕優秀選手接受王建民特訓.pdf",
+     "date": "2018-10-14",
+     "title": "中國信託力挺臺灣棒運　將邀年輕優秀選手接受王建民特訓",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1eq1YHzYq4XRfoPPuTJycyxpAcVj-5f0p",
+     "name": "2018.10.14_台版甲子園 197支隊伍爭霸.pdf",
+     "date": "2018-10-14",
+     "title": "台版甲子園 197支隊伍爭霸",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1XBNgynnxmOn_7wqljN2WhJhhPsPzJUh4",
+     "name": "2018.10.14_黑豹旗／呼應辜仲諒喊話 楊梅高中拚出感動3局.pdf",
+     "date": "2018-10-14",
+     "title": "黑豹旗／呼應辜仲諒喊話 楊梅高中拚出感動3局",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1q3EGOp6wySn9pPTNS6ygrIE0VsKD3vHk",
+     "name": "2018.11.16_國強保全展榮情 提供退除役官兵就業.pdf",
+     "date": "2018-11-16",
+     "title": "國強保全展榮情 提供退除役官兵就業",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1L3W9tZf3dFEtPA03XoBQAY7indoFfuLc",
+     "name": "2018.11.17_慢熱影響首戰表現 金門闖16強教練只給0分不開心.pdf",
+     "date": "2018-11-17",
+     "title": "慢熱影響首戰表現 金門闖16強教練只給0分不開心",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "14hNPG2MUat471mPUiKJjkqlzSX7iytgE",
+     "name": "2018.11.17_高中軟式／協志因雨裁定兩勝　景文、華德、楊梅闖16強.pdf",
+     "date": "2018-11-17",
+     "title": "高中軟式／協志因雨裁定兩勝　景文、華德、楊梅闖16強",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "18eqzeNjwF_cIHb9nWTliJGR1XEtTS2YS",
+     "name": "2018.11.19_高中軟式／去年亞軍協志捲土重來　輕取楊梅挺進8強.pdf",
+     "date": "2018-11-19",
+     "title": "高中軟式／去年亞軍協志捲土重來　輕取楊梅挺進8強",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "folderId": "1LzRHBbhC4LwRmqPdsP-qMJ6-urcKyRzx",
+   "items": [
+    {
+     "id": "1O0s_Khd389C3Y6pj8flpiFPcR7SI2M0c",
+     "name": "2019.01.31_龍潭報恩宮山財神2月17日慶元宵.pdf",
+     "date": "2019-01-31",
+     "title": "龍潭報恩宮山財神2月17日慶元宵",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1V8BRiR2kIGMZRiRwQ_2PDZwfHxe4zimq",
+     "name": "2019.03.13_北商大辦學績效佳 深受桃竹區高中職校長肯定.pdf",
+     "date": "2019-03-13",
+     "title": "北商大辦學績效佳 深受桃竹區高中職校長肯定",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "19qTIEmoQbQkwMiEMLyyNw7Z31QkBol6m",
+     "name": "2019.03.16_桃園G10貨櫃市集新裝亮相 「青年抬頭節」活動開跑.pdf",
+     "date": "2019-03-16",
+     "title": "桃園G10貨櫃市集新裝亮相 「青年抬頭節」活動開跑",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "10oW9VApdnPyEvniaj87qXAeq3q46Idhc",
+     "name": "2019.03.18_大學繁星結果出爐 高雄左營高中100人錄取.pdf",
+     "date": "2019-03-18",
+     "title": "大學繁星結果出爐 高雄左營高中100人錄取",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1xISSdeFaeqKZgNI0cbR7L9HhcnPQf0-5",
+     "name": "2019.03.18_繁星新化高中95人上榜全國第3 校方謝師.pdf",
+     "date": "2019-03-18",
+     "title": "繁星新化高中95人上榜全國第3 校方謝師",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1pw3cJJiXUaApEU4O5Tw6OmAqvN9aZmg-",
+     "name": "2019.03.18_良師春風化雨 觀音楊梅光啟等多校繁星好成績.pdf",
+     "date": "2019-03-18",
+     "title": "良師春風化雨 觀音楊梅光啟等多校繁星好成績",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1TOwPHq6BKGvjCO0CE-7PdC8dIu7xjzvk",
+     "name": "2019.03.19_〈北部〉復旦、治平、大華、育達 私中繁星閃耀.pdf",
+     "date": "2019-03-19",
+     "title": "〈北部〉復旦、治平、大華、育達 私中繁星閃耀",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1BXJ4CXgXi5k7nnxpEz_t7J_TRiAXQ-ko",
+     "name": "2019.04.01_結合宗教與創意 報恩宮鼓勵青年開拓人生.pdf",
+     "date": "2019-04-01",
+     "title": "結合宗教與創意 報恩宮鼓勵青年開拓人生",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ZOkku3igd5xzjJhh71aMP5Co1EwUHbOe",
+     "name": "2019.04.30_全中運柔道、角力隊表現優異 楊梅國中獲5金8銀4銅.pdf",
+     "date": "2019-04-30",
+     "title": "全中運柔道、角力隊表現優異 楊梅國中獲5金8銀4銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1XLWIiO5Mg_97pTa6T8J5OMCUhY8V8Hb_",
+     "name": "2019.05.17_〈北部〉《桃園》大學申請放榜 市立高中好表現.pdf",
+     "date": "2019-05-17",
+     "title": "〈北部〉《桃園》大學申請放榜 市立高中好表現",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "10W9QEKE01gu_nlOiAJGTXlfzpNKzgQdQ",
+     "name": "2019.10.25_我的冠軍女兒 楊梅高中女角力留級搏奧運.pdf",
+     "date": "2019-10-25",
+     "title": "我的冠軍女兒 楊梅高中女角力留級搏奧運",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1muqR8_in1CXwY58JpLK92LA2fD-8AYAX",
+     "name": "2019.10.26_台版冠軍女兒 高中女國手角逐奧運.pdf",
+     "date": "2019-10-26",
+     "title": "台版冠軍女兒 高中女國手角逐奧運",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1n9YglP4a-JJcyXq-WcyuaMwpR9LvQHHp",
+     "name": "2019.10.26_自願留級拚奧運　台版「冠軍女兒」真勵志.pdf",
+     "date": "2019-10-26",
+     "title": "自願留級拚奧運　台版「冠軍女兒」真勵志",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "16Cbdz8BMWYLOnZcJ9bFXLaNozY-lsnCO",
+     "name": "2019.10.27_中信盃黑豹旗／北中南21賽事激烈開打　竟出現17場提前「扣倒」.pdf",
+     "date": "2019-10-27",
+     "title": "中信盃黑豹旗／北中南21賽事激烈開打　竟出現17場提前「扣倒」",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1lHmq9F5bFfa-5Ou4F9tznEDG5j1mwi7k",
+     "name": "2019.11.03_中信盃黑豹旗／大園淘汰楊梅　睽違5年再闖64強.pdf",
+     "date": "2019-11-03",
+     "title": "中信盃黑豹旗／大園淘汰楊梅　睽違5年再闖64強",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1urLo9fUUWe09oqE8aGvodWR3Gzj4_PEA",
+     "name": "2019.11.04_全國中正盃柔道錦標賽開打 大同國小勇奪男團體、女子個人金牌.pdf",
+     "date": "2019-11-04",
+     "title": "全國中正盃柔道錦標賽開打 大同國小勇奪男團體、女子個人金牌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1N4aEdeYR4GDf2Qd7tCMoYKMzU6MuIAhs",
+     "name": "2019.11.05_桃市議員周玉琴為加強楊梅區建設 總質詢提出多項建議.pdf",
+     "date": "2019-11-05",
+     "title": "桃市議員周玉琴為加強楊梅區建設 總質詢提出多項建議",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "folderId": "1NvzaCil3oisltiKVb4yLrdCH8u9dd-o0",
+   "items": [
+    {
+     "id": "1L9T_Jc-KZ-YmJ99pIVfMiBNi1S4ZeJ4P",
+     "name": "2020.02.13_疫情影響課程 線上學習派上用場.pdf",
+     "date": "2020-02-13",
+     "title": "疫情影響課程 線上學習派上用場",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1JnZpmfLz80b2l2zoZFjKZjjQe_NLG7Xg",
+     "name": "2020.03.19_優於全國 桃園繁星錄取率62.08％.pdf",
+     "date": "2020-03-19",
+     "title": "優於全國 桃園繁星錄取率62.08％",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1GUt_3YpAlYsWSYMKCxWmWIk6QBX4tHWu",
+     "name": "2020.04.08_楊梅高中師生期盼已久「綜合教學大樓」新建完工.pdf",
+     "date": "2020-04-08",
+     "title": "楊梅高中師生期盼已久「綜合教學大樓」新建完工",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1U16PC3aW7oJFsq1iN9_g0IF0y1uorytU",
+     "name": "2020.04.13_銘傳繁星推薦 企管系最受考生青睞.pdf",
+     "date": "2020-04-13",
+     "title": "銘傳繁星推薦 企管系最受考生青睞",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1XQnYgkIGGxEqTyzFajFICzaIb6zGRBqj",
+     "name": "2020.04.21_水墨畫家戴武光精彩人生謝幕 桃園藝文界不捨.pdf",
+     "date": "2020-04-21",
+     "title": "水墨畫家戴武光精彩人生謝幕 桃園藝文界不捨",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1lyhvvDC3A6nhmkZsxBA7ugZz5_niVmVA",
+     "name": "2020.06.02_桃園青年局展演廳變身雲社慶直播棚 學生辦社團展.pdf",
+     "date": "2020-06-02",
+     "title": "桃園青年局展演廳變身雲社慶直播棚 學生辦社團展",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1qGMFf1s8zOkvM-hK4nBXqmbGDFuulFwr",
+     "name": "2020.06.03_讓實驗教育在楊梅紮根　鄭淑方為「趣創者」100名師生爭取校舍空間.pdf",
+     "date": "2020-06-03",
+     "title": "讓實驗教育在楊梅紮根　鄭淑方為「趣創者」100名師生爭取校舍空間",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1EJJuUrb39-mu-lAiMM18QTrIQXEpUcRo",
+     "name": "2020.06.05_會考拿5A選擇就近入學 桃市祭3年60萬元獎學金.pdf",
+     "date": "2020-06-05",
+     "title": "會考拿5A選擇就近入學 桃市祭3年60萬元獎學金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1HKopwCF4r2oAFBdaS4-EKorPztKlR6yh",
+     "name": "2020.06.22_北部九縣市第一屆高中生文學獎頒奬　透過寫作改變自己命運.pdf",
+     "date": "2020-06-22",
+     "title": "北部九縣市第一屆高中生文學獎頒奬　透過寫作改變自己命運",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ZWmG7TnDGK0CY-F_nna-pvDuYNsvZjwK",
+     "name": "2020.07.16_《跆拳道》這裡有批新鮮的教練才 品勢國家隊班底全中運聚首.pdf",
+     "date": "2020-07-16",
+     "title": "《跆拳道》這裡有批新鮮的教練才 品勢國家隊班底全中運聚首",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Ni3BsHSCXaBTMzu_HXZf2Qr9GeSxv03N",
+     "name": "2020.07.19_高中職漫研交流 青年局聯盟18校數百學生秘聚.pdf",
+     "date": "2020-07-19",
+     "title": "高中職漫研交流 青年局聯盟18校數百學生秘聚",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1c16q2bfXKJ-ReW_0iN2EA2wreXSTabKz",
+     "name": "2020.08.27_元培與楊梅高中締結策略聯盟 啟動課程合作.pdf",
+     "date": "2020-08-27",
+     "title": "元培與楊梅高中締結策略聯盟 啟動課程合作",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "151GPN58ueGG9LEiOTq30f9qrfvpBOxQK",
+     "name": "2020.09.10_「刻在你心底的名字」未上映就被6刷 2男神校園轟動.pdf",
+     "date": "2020-09-10",
+     "title": "「刻在你心底的名字」未上映就被6刷 2男神校園轟動",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1AG_oNVafm09rEE82_TQBAFru4KSjx_QO",
+     "name": "2020.09.15_楊梅生態埤塘復育順利 台北赤蛙數穩定成長.pdf",
+     "date": "2020-09-15",
+     "title": "楊梅生態埤塘復育順利 台北赤蛙數穩定成長",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1qVCmH1iQWLzkhuTLgjveUerwQNA19rKS",
+     "name": "2020.09.28_桃園康輔大賞缺資源堅持9年 青年局挹注20校公益大串聯.pdf",
+     "date": "2020-09-28",
+     "title": "桃園康輔大賞缺資源堅持9年 青年局挹注20校公益大串聯",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1vcQtIODWeex6cXmemleKCV9h7gaQ_Bvi",
+     "name": "2020.11.20_楊梅高中地政體驗營 擴大地政業務宣導效能.pdf",
+     "date": "2020-11-20",
+     "title": "楊梅高中地政體驗營 擴大地政業務宣導效能",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "15TJxav52g0TZw3DxtB6b3SPqkPP_qT7V",
+     "name": "2020.11.21_全國中正盃柔道錦標賽　楊梅國、高中柔道隊大放異彩.pdf",
+     "date": "2020-11-21",
+     "title": "全國中正盃柔道錦標賽　楊梅國、高中柔道隊大放異彩",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Fagg_L-vYNNZZx7gxQsoNO8nCPTaF03a",
+     "name": "2020.12.17_德修宮慈善文教基金會頒獎助學金 郭麗華：150萬支持學子獲平等學習機會.pdf",
+     "date": "2020-12-17",
+     "title": "德修宮慈善文教基金會頒獎助學金 郭麗華：150萬支持學子獲平等學習機會",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1yz9ho1VxQtmj6q4IgCUPAGN0xmEKHWMc",
+     "name": "2020.12.22_跆拳國手搖籃 桃園體育班成最大推手.pdf",
+     "date": "2020-12-22",
+     "title": "跆拳國手搖籃 桃園體育班成最大推手",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "17gVUMljv0LcE7zMzDyXLJ1F3NvFVH_Ok",
+     "name": "2020.12.28_楊梅高中「綜合教學大樓」總經費近3億 預後年6月完工.pdf",
+     "date": "2020-12-28",
+     "title": "楊梅高中「綜合教學大樓」總經費近3億 預後年6月完工",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "folderId": "1YceWkQAB8oxBIi0_GlIdDN6G0mxevvL7",
+   "items": [
+    {
+     "id": "1oQcLhVGI3mHQ_mfTUYXv7QsR1UGV8sji",
+     "name": "2021.03.17_110大學繁星放榜！94校系無人錄取 林口高中摘星最多.pdf",
+     "date": "2021-03-17",
+     "title": "110大學繁星放榜！94校系無人錄取 林口高中摘星最多",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1-g6bJ2TV-vZEj3THwKVPCuQh7kv1pUyg",
+     "name": "2021.03.17_繁星上榜111人全國第3 楊梅高中再寫新猶.pdf",
+     "date": "2021-03-17",
+     "title": "繁星上榜111人全國第3 楊梅高中再寫新猶",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "17JT8ALTUZYx5R0W3ZUvUTqMGso0F6Sw3",
+     "name": "2021.03.17_繁星放榜 新屋高中第一人錄取台大 楊梅高中錄取率全國第三.pdf",
+     "date": "2021-03-17",
+     "title": "繁星放榜 新屋高中第一人錄取台大 楊梅高中錄取率全國第三",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1nyMbhfOouNsrSGrSS4yuIXL18ZQzAIc4",
+     "name": "2021.03.17_繁星放榜 新屋高中第一人錄取台大 楊梅高中錄取率全國第三.pdf",
+     "date": "2021-03-17",
+     "title": "繁星放榜 新屋高中第一人錄取台大 楊梅高中錄取率全國第三",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1frnWOjQncLQFERv3G_eLzyEUIcKk862E",
+     "name": "2021.03.18_桃市亮點躍升計畫　多名學生錄取頂大.pdf",
+     "date": "2021-03-18",
+     "title": "桃市亮點躍升計畫　多名學生錄取頂大",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Y01EmDVOJYnimnvHnwZLZ7G7ODo7z1Pe",
+     "name": "2021.03.22_「為了保護台北赤蛙」下田插秧~楊梅高中.pdf",
+     "date": "2021-03-22",
+     "title": "「為了保護台北赤蛙」下田插秧~楊梅高中",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1DVAOxe4WjxzdUtLvH24e6gC3yYwNcwDf",
+     "name": "2021.04.19_楊梅高中陳晨新參加全中運抱金牌 全校師生與有榮焉.pdf",
+     "date": "2021-04-19",
+     "title": "楊梅高中陳晨新參加全中運抱金牌 全校師生與有榮焉",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1It_rQ9Jp0RFa0ZR78KidnBHIKn8ucGBP",
+     "name": "2021.04.20_仙草也能開課　楊梅高中培養學生地方認同.pdf",
+     "date": "2021-04-20",
+     "title": "仙草也能開課　楊梅高中培養學生地方認同",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "18HehIW2RQyyyQV1oHqodNVIi6Q3bfg0T",
+     "name": "2021.04.22_第61屆桃園市科展 大成國中數學、物理、地科3組奪第一.pdf",
+     "date": "2021-04-22",
+     "title": "第61屆桃園市科展 大成國中數學、物理、地科3組奪第一",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1aurGaHFvqFUWLSXhtzRW09SN6TY9OT4C",
+     "name": "2021.04.23_高中職學代8%保障 首度入法.pdf",
+     "date": "2021-04-23",
+     "title": "高中職學代8%保障 首度入法",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "18nyYn8NhO5XoO9nqGvWjCmWh3gT6Ylwv",
+     "name": "2021.04.26_全中運柔道角力賽 楊梅國、高中勇奪9金3銀14銅.pdf",
+     "date": "2021-04-26",
+     "title": "全中運柔道角力賽 楊梅國、高中勇奪9金3銀14銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "11r4DH8_gSZutbRBFYAdvmHeGoBtuKAhw",
+     "name": "2021.05.18_疫情升溫 桃緊急取消8場機車安全宣講.pdf",
+     "date": "2021-05-18",
+     "title": "疫情升溫 桃緊急取消8場機車安全宣講",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1RwesoT-VkNeLN-UfZPaDe4vfcZkGyXtz",
+     "name": "2021.09.06_石門區原生魚棲地遭入侵 各界清除強勢植物.pdf",
+     "date": "2021-09-06",
+     "title": "石門區原生魚棲地遭入侵 各界清除強勢植物",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1vQ8DjIDJnAJDCUPNAtQBrd1YBb7sUNBd",
+     "name": "2021.09.13_武陵高中開放外訂 他校未跟進.pdf",
+     "date": "2021-09-13",
+     "title": "武陵高中開放外訂 他校未跟進",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1My1pWD6RvN8_Nai3LB-q0kUKncczEeOj",
+     "name": "2021.09.25_桃園14所學校學習歷程遺失 教育局：爭取認證時間延長.pdf",
+     "date": "2021-09-25",
+     "title": "桃園14所學校學習歷程遺失 教育局：爭取認證時間延長",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "167pjh27hb260YyOtahtEmRjBrU4rxNY7",
+     "name": "20211018_楊梅高中仙旅奇緣.png",
+     "date": "2021-10-18",
+     "title": "楊梅高中仙旅奇緣",
+     "mime": "image/png"
+    },
+    {
+     "id": "1oA8DvrnIIa7OcmF4LDMqx7KhnNaaoT3P",
+     "name": "2021.10.21_更新老舊跑道 桃園41校獲中央補助3億元.pdf",
+     "date": "2021-10-21",
+     "title": "更新老舊跑道 桃園41校獲中央補助3億元",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1rTNSPlR0VOa8ABj2PD5aKwmJjzcIkJy-",
+     "name": "2021.11.10_中正盃柔道賽》連敗豪門高手 廖品鴻第3級快意摘金.pdf",
+     "date": "2021-11-10",
+     "title": "中正盃柔道賽》連敗豪門高手 廖品鴻第3級快意摘金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1aHfTdRFWhRW1zLudJ9yVMd_f--CmjLV-",
+     "name": "2021.11.11_中正盃柔道賽》一年內橫掃國高中大賽 蘇澳海事莊千旻女子第6級封后.pdf",
+     "date": "2021-11-11",
+     "title": "中正盃柔道賽》一年內橫掃國高中大賽 蘇澳海事莊千旻女子第6級封后",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1_HHZrxzA_AgxjNkE5E0ha7zj9EPGVYKf",
+     "name": "2021.11.16_「桃園城教育遊」結合24所大專院校及高中　激發學生適性發展潛力.pdf",
+     "date": "2021-11-16",
+     "title": "「桃園城教育遊」結合24所大專院校及高中　激發學生適性發展潛力",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1xN2oImHndPRkSRl_WUJw7h6NA2UnPLL6",
+     "name": "2021.11.16_桃園教育遊跨大學選修 鄭文燦：36門課助高中生找興趣.pdf",
+     "date": "2021-11-16",
+     "title": "桃園教育遊跨大學選修 鄭文燦：36門課助高中生找興趣",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1e7VT7liiHUjV8Ha7Ss1xBr75_w3Lt02n",
+     "name": "2021.11.17_高中跨大學選修 反應熱烈.pdf",
+     "date": "2021-11-17",
+     "title": "高中跨大學選修 反應熱烈",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1WKVoOr9oN1iIPGz7i0_qoN8etkwDpf4H",
+     "name": "2021.11.19_桃市府攜手政大 引進大學資源.pdf",
+     "date": "2021-11-19",
+     "title": "桃市府攜手政大 引進大學資源",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1tDNKeAtLxVnluXQpOBtkor1OG01JWJP7",
+     "name": "2021.11.20_點亮一盞燈 溫暖又幸福.pdf",
+     "date": "2021-11-20",
+     "title": "點亮一盞燈 溫暖又幸福",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1uiwKhdD97wkMxEi1fLWDcPLp5nSZsuVu",
+     "name": "2021.12.09_全國技藝賽 桃園23學子獲金手獎.pdf",
+     "date": "2021-12-09",
+     "title": "全國技藝賽 桃園23學子獲金手獎",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "folderId": "1dT5TpGmbi_Kiy-G6veFMF62ZOAanSVXv",
+   "items": [
+    {
+     "id": "1R2roqgjjdeQ84CjoNQNzeaosbi_vRbKX",
+     "name": "2022.01.17_111學年度桃連區高級中等學校相關入學簡章 即起公告上路.pdf",
+     "date": "2022-01-17",
+     "title": "111學年度桃連區高級中等學校相關入學簡章 即起公告上路",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1UqeFH6lKRLN1so4nyzNDd9GSjPvDQo1k",
+     "name": "2022.02.25_桃園推雙語教育 高國中小外師涵蓋率達43％.pdf",
+     "date": "2022-02-25",
+     "title": "桃園推雙語教育 高國中小外師涵蓋率達43％",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1rgvIZgfpjg6YSvLEVl8hFA0YrVTJZb7f",
+     "name": "2022.03.01_學測成績出爐 桃園多名5A學子就近入學考出好成績.pdf",
+     "date": "2022-03-01",
+     "title": "學測成績出爐 桃園多名5A學子就近入學考出好成績",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1gK8xdv9DY561Oq6zdCtnqF6P2jVKDlaG",
+     "name": "2022.04.12_111年全中運柔道高中組戰況激烈 屏東縣枋寮高中沈家姊妹雙金入袋.pdf",
+     "date": "2022-04-12",
+     "title": "111年全中運柔道高中組戰況激烈 屏東縣枋寮高中沈家姊妹雙金入袋",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1MLvh15j9wunMwUZOB0BFjdfP-M_8KRWV",
+     "name": "2022.04.19_桃園與清大簽訂教育合作備忘錄.pdf",
+     "date": "2022-04-19",
+     "title": "桃園與清大簽訂教育合作備忘錄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1MLcL2eI24Yo5w7TrHhwI4rCFQO6yIHf4",
+     "name": "2022.07.17_桃市楊梅高中陳晨新 全中運第8面金牌入袋.pdf",
+     "date": "2022-07-17",
+     "title": "桃市楊梅高中陳晨新 全中運第8面金牌入袋",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "14dorCboxEZvRbtmb6gzGwDqeCMAjKX05",
+     "name": "2022.07.20_111年全中運第2階段完賽 臺中市勇奪田徑18金 雲林縣獲得木球5金.pdf",
+     "date": "2022-07-20",
+     "title": "111年全中運第2階段完賽 臺中市勇奪田徑18金 雲林縣獲得木球5金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1q54wLFpLYGmuo8srwKi0jHTZjZKU-DB7",
+     "name": "2022.07.20_111年全中運角力五日賽事圓滿結束 明年新竹縣見.pdf",
+     "date": "2022-07-20",
+     "title": "111年全中運角力五日賽事圓滿結束 明年新竹縣見",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1MLnKnsgpzOSXyGOgJ6VWdR8BOktWAeOc",
+     "name": "2022.07.20_全中運》3天前終點前撲街痛失金牌　鍾兆妍再戰200公尺摘銀展笑顏doc.pdf",
+     "date": "2022-07-20",
+     "title": "全中運》3天前終點前撲街痛失金牌　鍾兆妍再戰200公尺摘銀展笑顏doc",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1rfa205ru3M3fRhWW4F0iDVikBpT7Ebh5",
+     "name": "2022.07.25_花蓮全中運柔道、角力賽　楊梅國、高中勇奪12金9銀8銅.pdf",
+     "date": "2022-07-25",
+     "title": "花蓮全中運柔道、角力賽　楊梅國、高中勇奪12金9銀8銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1j-b343KT-pTfpsxhAdxZP2rP5xzyiafK",
+     "name": "2022.08.16_史上最佳！桃園市全中運慶功 256面獎牌頒4572萬獎金doc.pdf",
+     "date": "2022-08-16",
+     "title": "史上最佳！桃園市全中運慶功 256面獎牌頒4572萬獎金doc",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1fkjb-L9QHri9a2GpoEa5oYTuJTvh8_ev",
+     "name": "2022.09.18_秋季賽》普通班李安翊破大會　劉妍瑾四金入袋最風光doc.pdf",
+     "date": "2022-09-18",
+     "title": "秋季賽》普通班李安翊破大會　劉妍瑾四金入袋最風光doc",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1yy4Xduv_Dszrlsxxv6attr_z1G86n5Ux",
+     "name": "2022.11.19_柔道中正盃》臺東體中包辦高男3金 孫立威冠軍多到記不清doc.pdf",
+     "date": "2022-11-19",
+     "title": "柔道中正盃》臺東體中包辦高男3金 孫立威冠軍多到記不清doc",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Sj2IGbb9b4e6RDHPvKhE5kXs7Cz69ZEi",
+     "name": "2022.12.05_永慶加盟桃園區四品牌助孩子們的夢想發光 力挺學子金牌路 呼籲大眾重視運動選手培養.pdf",
+     "date": "2022-12-05",
+     "title": "永慶加盟桃園區四品牌助孩子們的夢想發光 力挺學子金牌路 呼籲大眾重視運動選手培養",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1pH3MyT67q3Vxa772rIyrNIU2iupX5h6y",
+     "name": "2022.12.11_2022台北城市盃跆拳道邀請賽 台北體育館開踢.pdf",
+     "date": "2022-12-11",
+     "title": "2022台北城市盃跆拳道邀請賽 台北體育館開踢",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1jDN_LTE-L0rzlV-C8XewL-YT5JghAj9G",
+     "name": "2022.12.19_桃園勇奪技藝競賽34座金手獎、58座優勝、7職種全國第一市府頒獎金.pdf",
+     "date": "2022-12-19",
+     "title": "桃園勇奪技藝競賽34座金手獎、58座優勝、7職種全國第一市府頒獎金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1T2LXVH7H6ORX-oChhe8Cy2ZXkp6mL9QC",
+     "name": "2022.12.28_龍華攜手泰山楊梅高中 智慧創新應用競賽5隊獲獎.pdf",
+     "date": "2022-12-28",
+     "title": "龍華攜手泰山楊梅高中 智慧創新應用競賽5隊獲獎",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "folderId": "17g85XvIMnf3GImSxIUrzx0a8XIDubtW6",
+   "items": [
+    {
+     "id": "1zWfG39xO63VghT1AcYn5K9Erz3ap2tk_",
+     "name": "2023.02.12_桃市112年中小運圓滿閉幕 田徑15項30人、游泳37項57人破大會紀錄.pdf",
+     "date": "2023-02-12",
+     "title": "桃市112年中小運圓滿閉幕 田徑15項30人、游泳37項57人破大會紀錄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1w91qVhPIpgJuQylHbMybRIwISc3neSLE",
+     "name": "2023.02.15_桃園楊梅高中攜手台北內湖高中 推動雙語跨校遠距教學.pdf",
+     "date": "2023-02-15",
+     "title": "桃園楊梅高中攜手台北內湖高中 推動雙語跨校遠距教學",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1CenSyBWQ9AJs7pOvakv2t1gYwzEQhZD4",
+     "name": "2023.02.20_全國柔道、角力國手選拔賽　楊梅區選手大放異彩.pdf",
+     "date": "2023-02-20",
+     "title": "全國柔道、角力國手選拔賽　楊梅區選手大放異彩",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1YQMNZQUdF3EbUCyqCx0u4rkHnElQ48c8",
+     "name": "2023.03.11_數位科技 創新永續 桃園市112年度高中職博覽會開幕.pdf",
+     "date": "2023-03-11",
+     "title": "數位科技 創新永續 桃園市112年度高中職博覽會開幕",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1r3B1WI375AzOyUGzYeaSTWvZonbJXc80",
+     "name": "2023.03.18_全中運／跆拳道對打項目 平鎮高中昨奪三金成最大贏家.pdf",
+     "date": "2023-03-18",
+     "title": "全中運／跆拳道對打項目 平鎮高中昨奪三金成最大贏家",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1URq3uXzI-25lCMqixCihT7PNxsWSlO1m",
+     "name": "2023.03.21_桃園學生繁星錄取率曝光！這4校優於全國.pdf",
+     "date": "2023-03-21",
+     "title": "桃園學生繁星錄取率曝光！這4校優於全國",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1UfDxThzFcxGwr_FXYfSaJA3wYdx10b5R",
+     "name": "2023.04.17_石門好山好水被看見 保育協會踏查原生魚復育棲地.pdf",
+     "date": "2023-04-17",
+     "title": "石門好山好水被看見 保育協會踏查原生魚復育棲地",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1SytjNGQvsA0iVO7ldKNmn58UEb_PHL63",
+     "name": "2023.04.25_全中運》史上最多金！角力6金＋柔道4金 楊梅高中陳晨新囊括10金.pdf",
+     "date": "2023-04-25",
+     "title": "全中運》史上最多金！角力6金＋柔道4金 楊梅高中陳晨新囊括10金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1MgTHYRnnXJPScy7GAzO5669Kyavv2VZQ",
+     "name": "2023.04.25_空手道、柔道成績出爐  竹縣小將擊劍奪銅.pdf",
+     "date": "2023-04-25",
+     "title": "空手道、柔道成績出爐  竹縣小將擊劍奪銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1pAmWj_n408xnrEhC7vLgkTpVQXLsHdDj",
+     "name": "2023.05.05_鄉育攜手炙星投創共同創辦人　鼓勵學生把興趣融入專業.pdf",
+     "date": "2023-05-05",
+     "title": "鄉育攜手炙星投創共同創辦人　鼓勵學生把興趣融入專業",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1IbwF6jEHebF42FPcyn3shidEYWPe1aEW",
+     "name": "2023.05.26_台塑企業「守護千塘之鄉」首映會 廣邀定存大自然.pdf",
+     "date": "2023-05-26",
+     "title": "台塑企業「守護千塘之鄉」首映會 廣邀定存大自然",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1jKsDvCUcaenJaJXyG8f7Ga5AvcsPtP5M",
+     "name": "2023.06.22_為桃園爭光 田徑優秀選手獲表揚.pdf",
+     "date": "2023-06-22",
+     "title": "為桃園爭光 田徑優秀選手獲表揚",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "19B_evz85dEADhMaiNxjXudOE3tTVvnH9",
+     "name": "2023.07.01_東亞青柔道》逆轉復活奪參賽權 賴旻洋初次國際賽要奪牌.pdf",
+     "date": "2023-07-01",
+     "title": "東亞青柔道》逆轉復活奪參賽權 賴旻洋初次國際賽要奪牌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1oAk5idPmCZgxWlrTP4fXGUU4SFjlxegb",
+     "name": "2023.08.18_東亞青年運動會 賴旻洋柔道摘金.pdf",
+     "date": "2023-08-18",
+     "title": "東亞青年運動會 賴旻洋柔道摘金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1-ZYnxIwm4vhDstQdx8fdbv4tNFvI-1WQ",
+     "name": "2023.09.25_桃園青年局攜手14高校康輔社 與龜山陸光里民同樂.pdf",
+     "date": "2023-09-25",
+     "title": "桃園青年局攜手14高校康輔社 與龜山陸光里民同樂",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1LkCfynpXX1zQ59PXt15_8sLHFm2q97lH",
+     "name": "2023.10.04_桃園學子勇闖國際跆拳道賽事 狂拿20面金牌.pdf",
+     "date": "2023-10-04",
+     "title": "桃園學子勇闖國際跆拳道賽事 狂拿20面金牌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1pOEkkc2GxL5CMhge7L2AO_OMsOAeD7UP",
+     "name": "2023.11.08_柔道中正盃》東體林敬翔中正盃6連霸 楊梅賴旻洋升級照樣奪金.pdf",
+     "date": "2023-11-08",
+     "title": "柔道中正盃》東體林敬翔中正盃6連霸 楊梅賴旻洋升級照樣奪金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1kkNGn2DoLZhdnhvxaSsf0Mt3SoZwz6zd",
+     "name": "2023.12.28_復旦消防分隊即刻救援 喜獲重生.pdf",
+     "date": "2023-12-28",
+     "title": "復旦消防分隊即刻救援 喜獲重生",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "folderId": "1MRLSJekY6xxs1KmUUhK4Yjai_MKE0RAM",
+   "items": [
+    {
+     "id": "1dFhJJRjC0rOqx5ED9HkL8_FKO5oHomqa",
+     "name": "2024.01.01_楊梅元旦升旗典禮 儀隊熱鬧揭開序幕.pdf",
+     "date": "2024-01-01",
+     "title": "楊梅元旦升旗典禮 儀隊熱鬧揭開序幕",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1KW6R3HVN-aESg9t9ktQZNZLT2a6hKdBc",
+     "name": "2024.02.24_《田徑》一圓國手夢想 戴佑芩想闖出一片天.pdf",
+     "date": "2024-02-24",
+     "title": "《田徑》一圓國手夢想 戴佑芩想闖出一片天",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ycRYECFJNhxVPn7qdQ0cNyu6Dpm7lr4r",
+     "name": "2024.03.19_大學繁星放榜 桃園8市立高中推薦錄取率優於全國.pdf",
+     "date": "2024-03-19",
+     "title": "大學繁星放榜 桃園8市立高中推薦錄取率優於全國",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "19eE_Ai9U1QWRq2hAPYPX6DG6siJma4N5",
+     "name": "2024.03.19_桃園「多元跨域選修」逾千學子修課 發掘升學興趣.pdf",
+     "date": "2024-03-19",
+     "title": "桃園「多元跨域選修」逾千學子修課 發掘升學興趣",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "14wMJORY7_984CzQgOEeEEeWgk-udTGKA",
+     "name": "2024.03.19_桃園高國中生跨域選修逾千 升大找到興趣 副市長讚新鮮.pdf",
+     "date": "2024-03-19",
+     "title": "桃園高國中生跨域選修逾千 升大找到興趣 副市長讚新鮮",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "18MhQPkOSgeCS0jp2ElHDOb2QdIlMQxj2",
+     "name": "2024.04.09_《全中運》金牌國手升格金牌教練 陳湘婷帶出楊梅高中品勢隊史首金.pdf",
+     "date": "2024-04-09",
+     "title": "《全中運》金牌國手升格金牌教練 陳湘婷帶出楊梅高中品勢隊史首金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1wPIoIhiuQZ6TASKTrI3a8ZlxViIxdr0s",
+     "name": "2024.04.23_【全中運】達標U20世青賽！鳳山商工謝元愷110m跨欄飆13秒39 破大會摘金.pdf",
+     "date": "2024-04-23",
+     "title": "【全中運】達標U20世青賽！鳳山商工謝元愷110m跨欄飆13秒39 破大會摘金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1_MS7TAtHWZETjNNiTlTrAlOlLJGr9Q7b",
+     "name": "2024.04.23_全中運》高中最後一舞破大會摘金 謝元愷：勉強及格.pdf",
+     "date": "2024-04-23",
+     "title": "全中運》高中最後一舞破大會摘金 謝元愷：勉強及格",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1PBLnyEOETnrUKpDnTZRU-pK5jaevv-CV",
+     "name": "2024.04.26_全國中等學校運動會柔道與角力賽 楊梅國、高中選手榮獲8金5銀14銅.pdf",
+     "date": "2024-04-26",
+     "title": "全國中等學校運動會柔道與角力賽 楊梅國、高中選手榮獲8金5銀14銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1euCPzDTKx4fJPct76Nj_1d8txb3p7b5z",
+     "name": "2024.04.27_U20田徑亞錦賽》首擲就定江山 朱品薰標槍「金」喜.pdf",
+     "date": "2024-04-27",
+     "title": "U20田徑亞錦賽》首擲就定江山 朱品薰標槍「金」喜",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1FhqZw2jN11ND4nhmEpqk_00g9Inn09BO",
+     "name": "2024.04.30_第三屆全國高中生文學獎頒獎典禮　張善政：盼學生文學創作之路持續發光發熱.pdf",
+     "date": "2024-04-30",
+     "title": "第三屆全國高中生文學獎頒獎典禮　張善政：盼學生文學創作之路持續發光發熱",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1x9A1NEO-SlbNhwsnZ1wrTH7WcxncHCKi",
+     "name": "2024.05.07_表揚95位高中技藝技能競賽績優學生 張善政：盼桃園技職教育持續發展.pdf",
+     "date": "2024-05-07",
+     "title": "表揚95位高中技藝技能競賽績優學生 張善政：盼桃園技職教育持續發展",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1AVKefrz694fNb4L0vdgaOtfH9RIrgTKf",
+     "name": "2024.05.25_113年全中運桃市績優選手頒獎 總獎金3,959萬元52校537位選手獲獎.pdf",
+     "date": "2024-05-25",
+     "title": "113年全中運桃市績優選手頒獎 總獎金3,959萬元52校537位選手獲獎",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Xcx2CKpeupaEglp0noQgnbMkmtUFvWpE",
+     "name": "2024.06.01_元智大學以樂會友 國際音樂會登場哈佛也助陣.pdf",
+     "date": "2024-06-01",
+     "title": "元智大學以樂會友 國際音樂會登場哈佛也助陣",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1STyXw6MEVX5wuAvILIKkZH8UD_Pmm70A",
+     "name": "2024.06.03_桃園城市變裝嘉年華落幕　最強Cosplayer王者誕生將進軍日本.pdf",
+     "date": "2024-06-03",
+     "title": "桃園城市變裝嘉年華落幕　最強Cosplayer王者誕生將進軍日本",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ozuARZvbnC2ljwYCsS6ySFmL373_iXA4",
+     "name": "2024.06.19_警民一體「踢」飛詐欺　楊梅辦理社區治安會議共建友善通報網.pdf",
+     "date": "2024-06-19",
+     "title": "警民一體「踢」飛詐欺　楊梅辦理社區治安會議共建友善通報網",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1xrla3L3DzJwLeU78mzdMaEMK7HzikRbu",
+     "name": "2024.06.25_基隆市遴選校長 2校8搶1.pdf",
+     "date": "2024-06-25",
+     "title": "基隆市遴選校長 2校8搶1",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1qlk8M4wqnTiNEQh05Qah7_KzfkRGNG02",
+     "name": "2024.09.07_2024桃園體表會暨體育有功人員表揚　張市長：持續運用科技提升運動體驗.pdf",
+     "date": "2024-09-07",
+     "title": "2024桃園體表會暨體育有功人員表揚　張市長：持續運用科技提升運動體驗",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1OM8GctZtxy8sakdtO4ClXT3472Ax1DvQ",
+     "name": "2024.11.01_臺灣小將世中運奪79獎牌　破歷屆紀錄.pdf",
+     "date": "2024-11-01",
+     "title": "臺灣小將世中運奪79獎牌　破歷屆紀錄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1FIbYnhI1IQOdj-V7iE3owL03zs9DfCUr",
+     "name": "2024.11.12_柔道中正盃》-100KG對決余冠呈矮剋高 新民鬩牆戰徐昱鎧勝師兄.pdf",
+     "date": "2024-11-12",
+     "title": "柔道中正盃》-100KG對決余冠呈矮剋高 新民鬩牆戰徐昱鎧勝師兄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1A1t9SMKqxbXPQfgpXoA1pwdsjeooGo8Y",
+     "name": "2024.11.13_為健康向前奔馳 永慶加盟四品牌桃園經管會號召2,300人跑起來.pdf",
+     "date": "2024-11-13",
+     "title": "為健康向前奔馳 永慶加盟四品牌桃園經管會號召2,300人跑起來",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "14kY2IfSTW3k3QtmHJTUrqnQiGonniZRG",
+     "name": "2024.11.14_柔道中正盃》清華大學初試身手　勇奪社會甲組團體賽金牌.pdf",
+     "date": "2024-11-14",
+     "title": "柔道中正盃》清華大學初試身手　勇奪社會甲組團體賽金牌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1xDd5tMv2vbzrosIp3M_AIaWtlU9vYhMh",
+     "name": "2024.11.17_桃園最大校園社團盛事 24校50社團展示學習成就.pdf",
+     "date": "2024-11-17",
+     "title": "桃園最大校園社團盛事 24校50社團展示學習成就",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1NoJ_OY1o8RD08RU0-VaSuqiimwCMH_Pq",
+     "name": "2024.11.18_假日跨域課程多元豐富 打造國高中生自主探索與適性學習優質園地.pdf",
+     "date": "2024-11-18",
+     "title": "假日跨域課程多元豐富 打造國高中生自主探索與適性學習優質園地",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1L7dnzQKlaSkqX2VY-VWuKM-sPuGVJzUy",
+     "name": "2024.12.05_桃園市美術教育學會巡迴聯展 歡迎民眾前往楊梅高中紅土藝廊觀賞.pdf",
+     "date": "2024-12-05",
+     "title": "桃園市美術教育學會巡迴聯展 歡迎民眾前往楊梅高中紅土藝廊觀賞",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1syrUEwR4XKcLByCi-RGWc0OvaNWriR9V",
+     "name": "2024.12.16_德修宮慈善文教基金會清寒獎助學金　減輕學子學習負擔.pdf",
+     "date": "2024-12-16",
+     "title": "德修宮慈善文教基金會清寒獎助學金　減輕學子學習負擔",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1IF8JhLmBZEJyUy3jgKUwAUrUOHA6XPqD",
+     "name": "2024.12.23_建設公司董座黃文進種樹愛地球 連2年共捐328株櫻花樹給桃市府.pdf",
+     "date": "2024-12-23",
+     "title": "建設公司董座黃文進種樹愛地球 連2年共捐328株櫻花樹給桃市府",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "folderId": "1sHihN-_Uj-mRHQr0F2oBwrH07Y-7OTTy",
+   "items": [
+    {
+     "id": "1eSdGTn3C4yMd6p9fjKlAXpuA_ZvdXRf4",
+     "name": "2025.01.01_楊梅元旦升旗熱鬧開場 迎接新年共享「梅好未來」.pdf",
+     "date": "2025-01-01",
+     "title": "楊梅元旦升旗熱鬧開場 迎接新年共享「梅好未來」",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1kUQUicXF9eiMW14Aq1EapePMFLURtMda",
+     "name": "2025.01.04_桃園中小學聯合運動會開幕 2540選手較勁.pdf",
+     "date": "2025-01-04",
+     "title": "桃園中小學聯合運動會開幕 2540選手較勁",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1nToHB2X_KkH1F9vSshhCrOluiEvNbijb",
+     "name": "2025.02.17_春季盃》鄭兆村當助教 戴佑芩標槍突破心魔雪恥摘金.pdf",
+     "date": "2025-02-17",
+     "title": "春季盃》鄭兆村當助教 戴佑芩標槍突破心魔雪恥摘金",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1QaJupamlDi441mgJ-B03zAHAGBAstw3U",
+     "name": "2025.03.11_桃青春主場秀 3月29日樂團熱血開唱.pdf",
+     "date": "2025-03-11",
+     "title": "桃青春主場秀 3月29日樂團熱血開唱",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1hvQYtgHr4NiYFZJ4xlr9Ib4AN0t4DyNZ",
+     "name": "2025.03.11_鄭兆村青年盃田徑賽逆轉奪冠 遺憾未達亞錦賽標準.pdf",
+     "date": "2025-03-11",
+     "title": "鄭兆村青年盃田徑賽逆轉奪冠 遺憾未達亞錦賽標準",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1jTgzB5mSqVSVhFVcMuh-TrPCdCG4Ihu0",
+     "name": "2025.03.18_大學繁星推薦放榜 桃園市立高中錄取率達65.69％.pdf",
+     "date": "2025-03-18",
+     "title": "大學繁星推薦放榜 桃園市立高中錄取率達65.69％",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1vjZ8_Ugk9ihxillclODuUbLj2lQZrDhH",
+     "name": "2025.03.20_加油！桃園市授旗迎戰全原運 拚總錦標5連霸.pdf",
+     "date": "2025-03-20",
+     "title": "加油！桃園市授旗迎戰全原運 拚總錦標5連霸",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1HSQnojT3MKQRT_iyLXmTnVBYp7_Y0v_B",
+     "name": "2025.03.25_青春熱血！113學年度全中錦跆拳道賽見證未來之星誕生.pdf",
+     "date": "2025-03-25",
+     "title": "青春熱血！113學年度全中錦跆拳道賽見證未來之星誕生",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1iVrYYgkHrWHx_qwqxEJpKcls7lfvMpYy",
+     "name": "2025.04.15_翻轉未來不是夢！ 創教育升學素養講座盛典直擊.pdf",
+     "date": "2025-04-15",
+     "title": "翻轉未來不是夢！ 創教育升學素養講座盛典直擊",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "16B8B9LZqmIBnqYqNpEALFMEcEwfJ1JFy",
+     "name": "2025.04.21_全中運田徑》太神！楊梅高中吳育廷準決賽飆13秒27 破U20全國紀錄.pdf",
+     "date": "2025-04-21",
+     "title": "全中運田徑》太神！楊梅高中吳育廷準決賽飆13秒27 破U20全國紀錄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1FEIppE3l4VdCS5CGNuUoPYiKmpwMv5RT",
+     "name": "2025.04.21_全中運高男110公尺跨欄 吳育廷破U20全國紀錄.pdf",
+     "date": "2025-04-21",
+     "title": "全中運高男110公尺跨欄 吳育廷破U20全國紀錄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1AUNz8D_KHbZSxCn_-fGKY5hlBH_UdRIi",
+     "name": "2025.04.22_全中運／吳育廷男子百欄飆出13秒15 創U20亞洲新紀錄.pdf",
+     "date": "2025-04-22",
+     "title": "全中運／吳育廷男子百欄飆出13秒15 創U20亞洲新紀錄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1cFoUX3aee0nIzeGaeqHiko56N88g2N9X",
+     "name": "2025.04.23_全中運》吳育廷百十跨欄13.15秒 寫U20亞洲紀錄.pdf",
+     "date": "2025-04-23",
+     "title": "全中運》吳育廷百十跨欄13.15秒 寫U20亞洲紀錄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "10tBQzKWBrHwIqRM3Xm8hU6e7JxrolNG4",
+     "name": "2025.04.23_全中運》吳育廷罩門有解 樹立亞洲新障礙.pdf",
+     "date": "2025-04-23",
+     "title": "全中運》吳育廷罩門有解 樹立亞洲新障礙",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1e9C9MbM-t-_0bXbuTk8u5kwdC8ftBS1q",
+     "name": "2025.04.23_全中運／110公尺跨欄13秒15衝線 吳育廷創U20新猷.pdf",
+     "date": "2025-04-23",
+     "title": "全中運／110公尺跨欄13秒15衝線 吳育廷創U20新猷",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "13xjgG5NXq86xlFg-VCaPle0UcMuOPXWW",
+     "name": "2025.04.23_全中運／躍上更高階 吳育廷與學長競爭接班「欄神」.pdf",
+     "date": "2025-04-23",
+     "title": "全中運／躍上更高階 吳育廷與學長競爭接班「欄神」",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Y5H8BE2GV7OCQCYe3cVEDrtT1K39-bXH",
+     "name": "2025.04.24_全中運》400公尺跨欄破紀錄 吳育廷躋身2025年世界U20第五傑.pdf",
+     "date": "2025-04-24",
+     "title": "全中運》400公尺跨欄破紀錄 吳育廷躋身2025年世界U20第五傑",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1V8AmmgEJA29mtGbrn52OXqI6BYtomSgy",
+     "name": "2025.04.24_全中運田徑》狂！吳育廷110、400M跨欄都摘金 寫下空前紀錄.pdf",
+     "date": "2025-04-24",
+     "title": "全中運田徑》狂！吳育廷110、400M跨欄都摘金 寫下空前紀錄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1mK6XHw3NLAT2C2Bo9a2j-Z3RUMW7iNwj",
+     "name": "2025.04.25_全中運》關鍵夜會1小時 吳育廷跨出奇蹟.pdf",
+     "date": "2025-04-25",
+     "title": "全中運》關鍵夜會1小時 吳育廷跨出奇蹟",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1LppkMt-wXjGJSxhCzZ5PbhbWHWFU5H-a",
+     "name": "2025.04.29_《全大運》北市大創歷史新猷 隊史首次稱霸跆拳道品勢男女團金牌.pdf",
+     "date": "2025-04-29",
+     "title": "《全大運》北市大創歷史新猷 隊史首次稱霸跆拳道品勢男女團金牌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Vem6EQ0BzjVVFNtUNZzP7c_6Fw7mMC3W",
+     "name": "2025.04.29_被吳育廷破跨欄U20全國紀錄 謝元愷期待大學對決.pdf",
+     "date": "2025-04-29",
+     "title": "被吳育廷破跨欄U20全國紀錄 謝元愷期待大學對決",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1noAAX3Z9fmtr4w1O9jgXjF8iL5-Rc0ui",
+     "name": "2025.05.20_桃園角力三級培訓開花結果 全中運、全原運奪17面金牌.pdf",
+     "date": "2025-05-20",
+     "title": "桃園角力三級培訓開花結果 全中運、全原運奪17面金牌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Q3LfrOLmwetojqsLcu0_fWT572rjK4hb",
+     "name": "2025.05.24_桃園全中運獎牌大豐收 選手超強表現全曝光.pdf",
+     "date": "2025-05-24",
+     "title": "桃園全中運獎牌大豐收 選手超強表現全曝光",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1PH-ifiGCR3b2Gkk8H6zD-HAK__jDUK5n",
+     "name": "2025.05.28_桃園體育 實力躍升 全中運創佳績.pdf",
+     "date": "2025-05-28",
+     "title": "桃園體育 實力躍升 全中運創佳績",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "114euh0p9lV6uVVO5oJ6Lb7okuQTyEZ88",
+     "name": "2025.06.06_田徑》亞錦賽奪銅不是最佳表現 江靜緣要向世錦賽金牌請益.pdf",
+     "date": "2025-06-06",
+     "title": "田徑》亞錦賽奪銅不是最佳表現 江靜緣要向世錦賽金牌請益",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "18Wn78EcxIAN5vxTM84GRtAmtDIMqvg-v",
+     "name": "2025.06.12_學測後遇父親因病離世 平鎮高中學生下定決心前進醫學系.pdf",
+     "date": "2025-06-12",
+     "title": "學測後遇父親因病離世 平鎮高中學生下定決心前進醫學系",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1SdHv8HMtAawjqRGrq2OXNEbtXaqEQHXH",
+     "name": "2025.06.15_青年社團大集合！桃園學子藝文廣場登台演出 接力展現豐富創意.pdf",
+     "date": "2025-06-15",
+     "title": "青年社團大集合！桃園學子藝文廣場登台演出 接力展現豐富創意",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1hnorxDHY8uSBOGvuH128AAra7ttPXhSE",
+     "name": "2025.06.19_「畢業也要回來！」為了一封信的約定，蘇俊賓赴約高中生桌遊局.pdf",
+     "date": "2025-06-19",
+     "title": "「畢業也要回來！」為了一封信的約定，蘇俊賓赴約高中生桌遊局",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1THfAXFLVZ8LAlaT4cMAM4lE-Gkpj35d7",
+     "name": "2025.06.19_全國首創生態桌遊 蘇俊賓同樂鼓勵楊梅高中生.pdf",
+     "date": "2025-06-19",
+     "title": "全國首創生態桌遊 蘇俊賓同樂鼓勵楊梅高中生",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "13Pqyy1yu9TfUZM-vokp5SC0ap2PddIAC",
+     "name": "2025.06.19_楊梅高中學生設計環保桌遊 副市長蘇俊賓玩到入迷.pdf",
+     "date": "2025-06-19",
+     "title": "楊梅高中學生設計環保桌遊 副市長蘇俊賓玩到入迷",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "14yJ8GVOPVL-5WEF5744m41kKcwQ4Lg3W",
+     "name": "2025.07.08_桃連區高中免試入學22人落榜 桃市教育局：志願填太少是主因.pdf",
+     "date": "2025-07-08",
+     "title": "桃連區高中免試入學22人落榜 桃市教育局：志願填太少是主因",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1BCw1bwDh-ueTpVQUYLkYv1Z_G51Vi9aM",
+     "name": "2025.07.08_桃連區高中免試入學、特招放榜 報到時間到這時.pdf",
+     "date": "2025-07-08",
+     "title": "桃連區高中免試入學、特招放榜 報到時間到這時",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1-rtiFjADN6r9xipBTs-pJqvNrQ7EMtCi",
+     "name": "2025.07.08_桃連區高中免試入學、特色招生放榜 總錄取率達99.8％.pdf",
+     "date": "2025-07-08",
+     "title": "桃連區高中免試入學、特色招生放榜 總錄取率達99.8％",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ZAKucvNVvz2j7b9RTvvvl0L5f5MkXQFm",
+     "name": "2025.08.21_明志科技大學攜手產官學研　推動台灣瀕危物種復育　打造校園永續新典範.pdf",
+     "date": "2025-08-21",
+     "title": "明志科技大學攜手產官學研　推動台灣瀕危物種復育　打造校園永續新典範",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1jiEFAdXaGPuXE50Wg3gbh-bSqZ3naTkB",
+     "name": "2025.09.09_大學資源進入高中 雄中和花商學生共上台師大Python AI課.pdf",
+     "date": "2025-09-09",
+     "title": "大學資源進入高中 雄中和花商學生共上台師大Python AI課",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "111idP2Aqod-HjuSkqV7DJTd74dLfpL2p",
+     "name": "2025.09.09_攜手大學推動多元選修　共創學習新樣貌.pdf",
+     "date": "2025-09-09",
+     "title": "攜手大學推動多元選修　共創學習新樣貌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1bJ9HnkOaEDebos_hvVKJhbNY0hMG5E8m",
+     "name": "2025.09.14_桃青料理營業中！微市集11校15攤特色廚藝 展現社團日常.pdf",
+     "date": "2025-09-14",
+     "title": "桃青料理營業中！微市集11校15攤特色廚藝 展現社團日常",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1GX6OnhyA8L1lZVB3R9y2IVTmFTLbXbt3",
+     "name": "2025.09.15_桃園青年局攜手11校餐飲社團　擺攤展現青春廚藝.pdf",
+     "date": "2025-09-15",
+     "title": "桃園青年局攜手11校餐飲社團　擺攤展現青春廚藝",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1PUO_rTjh3mQSmWkN_9ANAEvMeCB702-O",
+     "name": "2025.10.15_新北石門農場與台灣大學攜手 簽署備忘錄強化生態復育.pdf",
+     "date": "2025-10-15",
+     "title": "新北石門農場與台灣大學攜手 簽署備忘錄強化生態復育",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1falh9WPPsknlI2VM8XQr2ZbxqQKZG-WY",
+     "name": "2025.10.20_瑞健醫療連續四年響應臺灣科普環島列車 推進精準醫療基礎教育邁向新里程.pdf",
+     "date": "2025-10-20",
+     "title": "瑞健醫療連續四年響應臺灣科普環島列車 推進精準醫療基礎教育邁向新里程",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "15rBOEv2CCJ4lfi37cIYhircbc076Vnsu",
+     "name": "2025.10.29_亞青運》第7金出爐！黃廼軒勇奪男子柔道60公斤級金牌.pdf",
+     "date": "2025-10-29",
+     "title": "亞青運》第7金出爐！黃廼軒勇奪男子柔道60公斤級金牌",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1xSmpcn-IIPNdDnRm2rOiVAkmjRRlXK_O",
+     "name": "2025.10.31_科技引航‧接軌國際‧共創永續 桃園市政府教育局引領高中教育新未來.pdf",
+     "date": "2025-10-31",
+     "title": "科技引航‧接軌國際‧共創永續 桃園市政府教育局引領高中教育新未來",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1q0JcWuyed8__JbfYuMjk-cl3_FFWyVP9",
+     "name": "2025.11.11_永慶加盟四品牌桃園經管會揪楊梅高中師生路跑 2700人熱血響應.pdf",
+     "date": "2025-11-11",
+     "title": "永慶加盟四品牌桃園經管會揪楊梅高中師生路跑 2700人熱血響應",
+     "mime": "application/pdf"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "folderId": "1gsGdhy8CIvmM3J9oAz4VbGNfCPlccjn2",
+   "items": [
+    {
+     "id": "1WhwtiQTljQqeAF29pALfhssrsLx1wkOl",
+     "name": "2026.3.14桃園首創教育結合產業博覽會　蘇俊賓：開創學子學習與職涯多元路徑.pdf",
+     "date": "2026-03-14",
+     "title": "桃園首創教育結合產業博覽會　蘇俊賓：開創學子學習與職涯多元路徑",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1oQcQ1FZPehzufnaQqe6IN6X-ibwmL_JR",
+     "name": "2026.3.14桃園首創！教育結合產業博覽會　蘇俊賓：讓學生形成更完整視野.pdf",
+     "date": "2026-03-14",
+     "title": "桃園首創！教育結合產業博覽會　蘇俊賓：讓學生形成更完整視野",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1OK_8T93ooVrj9EE5rywAtcfixqOo2vNV",
+     "name": "2026.4.2Newtalk新聞-4戴佑芩全中運標槍破大會摘金　想拚達標名古屋亞運.pdf",
+     "date": "2026-04-02",
+     "title": "Newtalk新聞-4戴佑芩全中運標槍破大會摘金　想拚達標名古屋亞運",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1TtgZQ3_rUA7cUpAwccc0AXeMKjgEGdMF",
+     "name": "2026.4.23戴佑芩全中運標槍破大會摘金　想拚達標名古屋亞運.pdf",
+     "date": "2026-04-23",
+     "title": "戴佑芩全中運標槍破大會摘金　想拚達標名古屋亞運",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Na0qvRWRIZsp8vLSJx8u-gs9mPtO9PoW",
+     "name": "2026.4.24自由體育-全中運》戴佑芩巧勁勝蠻力 標槍2連霸.pdf",
+     "date": "2026-04-24",
+     "title": "自由體育-全中運》戴佑芩巧勁勝蠻力 標槍2連霸",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1r-wCiI-eurqV0D9TAb6fYN1CGuM-Lf-C",
+     "name": "2026.4.25僑務電子報-戴佑芩全中運標槍破大會摘金　想拚達標名古屋亞運.pdf",
+     "date": "2026-04-25",
+     "title": "僑務電子報-戴佑芩全中運標槍破大會摘金　想拚達標名古屋亞運",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1xXjkAP471aIkVJlKTvQ-SNbXIl_rw1Lf",
+     "name": "2026.5.27桃園3校拚實力 多元教育齊發光.pdf",
+     "date": "2026-05-27",
+     "title": "桃園3校拚實力 多元教育齊發光",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1F09BRn1A5gOFguXk-kek-KmAd0fbLqG6",
+     "name": "2026.5.29桃市表揚97位高中技藝技能競賽績優學生　張善政勉勵結合AI強化競爭力.pdf",
+     "date": "2026-05-29",
+     "title": "桃市表揚97位高中技藝技能競賽績優學生　張善政勉勵結合AI強化競爭力",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "12v8orIfEMPjz847llrcMbCtD-yxeZ99I",
+     "name": "2026.5.30桃園全中運勇奪238面獎牌 市府發4597萬獎金持續支持優秀選手.pdf",
+     "date": "2026-05-30",
+     "title": "桃園全中運勇奪238面獎牌 市府發4597萬獎金持續支持優秀選手",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "12D-f8nh0V0Ot9aCOsmp7aMdqD7yWHrPs",
+     "name": "2026.5.30桃市全中運勇奪238面獎牌 張善政勉選手持續超越自我.pdf",
+     "date": "2026-05-30",
+     "title": "桃市全中運勇奪238面獎牌 張善政勉選手持續超越自我",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1LNaOMULVjI5OCeY4CPpQMER6dRw9-9y7",
+     "name": "2026.5.31U20亞青田徑賽》戴佑芩標槍56公尺91摘台灣首金　中華隊累計1金5銀2銅.pdf",
+     "date": "2026-05-31",
+     "title": "U20亞青田徑賽》戴佑芩標槍56公尺91摘台灣首金　中華隊累計1金5銀2銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "11W3u2vdQHdDvuUO8hInwfd7sCOopamCT",
+     "name": "2026.5.31桃園全中運勇奪238面獎牌 市府發4597萬獎金持續支持優秀選手.pdf",
+     "date": "2026-05-31",
+     "title": "桃園全中運勇奪238面獎牌 市府發4597萬獎金持續支持優秀選手",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1g6mzdbuVZ_hu-Xq0MinANihFCeocXsQl",
+     "name": "2026.6.1U20田徑亞錦賽台灣獲2金6銀4銅 打破兩項全國紀錄.pdf",
+     "date": "2026-06-01",
+     "title": "U20田徑亞錦賽台灣獲2金6銀4銅 打破兩項全國紀錄",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1yB-QemmHmauEpTC_8iSiZntGvxv8rLg-",
+     "name": "2026.6.7田徑》U20標槍奪金後返台出賽 戴佑芩受雨勢影響奪銅.pdf",
+     "date": "2026-06-07",
+     "title": "田徑》U20標槍奪金後返台出賽 戴佑芩受雨勢影響奪銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1FM3XldFzw_d7PchEJ_whMqEWyzFSVxsG",
+     "name": "2026.6.30臻鼎教育基金會頒發630萬元獎助學金　張市長：深化產學連結培育桃園技職人才.pdf",
+     "date": "2026-06-30",
+     "title": "臻鼎教育基金會頒發630萬元獎助學金　張市長：深化產學連結培育桃園技職人才",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1LF1wA-7zanwB4TzUlXEJoHb_PW-mZdEV",
+     "name": "2026.7.7桃連區高中免試入學、特招今放榜！重要時程一次看.pdf",
+     "date": "2026-07-07",
+     "title": "桃連區高中免試入學、特招今放榜！重要時程一次看",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1PrcKIrgI2QymyF-uh08_Ht0Mskcn8CM_",
+     "name": "2026.7.7桃連區高中免試入學及特色招生今放榜　多元築夢、適才適性.pdf",
+     "date": "2026-07-07",
+     "title": "桃連區高中免試入學及特色招生今放榜　多元築夢、適才適性",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1bPe5PzvNDl5UtrBsKHn26zreeArDK8dJ",
+     "name": "2026.7.7桃連區高中免試入學放榜 錄取率99.3％ 92人落榜主因曝光.pdf",
+     "date": "2026-07-07",
+     "title": "桃連區高中免試入學放榜 錄取率99.3％ 92人落榜主因曝光",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1wavS6bQALZExtKriCC22WbDoWf2SMDdI",
+     "name": "2026.7.8桃連區高中免試入學放榜 錄取率99.3%.pdf",
+     "date": "2026-07-08",
+     "title": "桃連區高中免試入學放榜 錄取率99.3%",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1hwCqZqp_kFsXKPPWfn54KZW86ZlIDqYW",
+     "name": "2026.7.8韓國半導體高中掀熱潮台灣如何打造下一代晶片人才？ 從政府政策、產業參與到教育扎根，台灣正建構完整科技人才供應鏈.pdf",
+     "date": "2026-07-08",
+     "title": "韓國半導體高中掀熱潮台灣如何打造下一代晶片人才？ 從政府政策、產業參與到教育扎根，台灣正建構完整科技人才供應鏈",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1oq1yWnvdt6_INvNqTCvoN4c9mwe4bjAl",
+     "name": "2026.7.14 梅高學子走進老街 服務學習護老屋.pdf",
+     "date": "2026-07-14",
+     "title": "梅高學子走進老街 服務學習護老屋",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1w47k6JZFNdozOcXT2vZbyZu2XjZEBurE",
+     "name": "2026.8.10 U20世界田徑錦標賽傳捷報！標槍戴佑芩摘銅、台灣首面獎牌開張.pdf",
+     "date": "2026-08-10",
+     "title": "U20世界田徑錦標賽傳捷報！標槍戴佑芩摘銅、台灣首面獎牌開張",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1J-FI2D99awzWTwE212Jmv21HmDcmaNN2",
+     "name": "2026.8.17 115學年度大學分科測驗入學放榜 桃園學子錄取率近9成展現多元實力.pdf",
+     "date": "2026-08-17",
+     "title": "115學年度大學分科測驗入學放榜 桃園學子錄取率近9成展現多元實力",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1Kl9PJqyns2jhs_3cafEJc7EaF-YCg-rI",
+     "name": "2026.8.18 桃園大學分科測驗錄取率近9成 學子逆轉人生勇闖頂大.pdf",
+     "date": "2026-08-18",
+     "title": "桃園大學分科測驗錄取率近9成 學子逆轉人生勇闖頂大",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ycecR1-5B0alN_k-qD3TTIB0owsBAet9",
+     "name": "2026.9.11AI導入圖書館經營開啟校園閱讀服務新思維.pdf",
+     "date": "2026-09-11",
+     "title": "AI導入圖書館經營開啟校園閱讀服務新思維",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ieBIhgLhQD2fYY2KZGu8rpGlUZ_8n53v",
+     "name": "2026.11.8全民運跆拳道品勢賽 世錦賽國手包辦2金1銅.pdf",
+     "date": "2026-11-08",
+     "title": "全民運跆拳道品勢賽 世錦賽國手包辦2金1銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1o55ss-V2o8UxiyXaUk25-LM_JyHJPJOS",
+     "name": "2026.11.8跆拳道》全民運動品勢錦標賽 世錦國手梁芷甯2金1銅大贏家.pdf",
+     "date": "2026-11-08",
+     "title": "跆拳道》全民運動品勢錦標賽 世錦國手梁芷甯2金1銅大贏家",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1m7YJhgLGoBfMr2rKVCPECLdjCVcHPcsK",
+     "name": "2026.11.8跆拳道》全民運動跆拳道品勢錦標賽　世錦國手梁芷甯包辦2金1銅.pdf",
+     "date": "2026-11-08",
+     "title": "跆拳道》全民運動跆拳道品勢錦標賽　世錦國手梁芷甯包辦2金1銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "14e3BlxJjzlnqNkxNKUvoJ7JdgBCHs2Fz",
+     "name": "2026.11.8跆拳道／全民運動跆拳道品勢錦標賽 世錦國手梁芷甯包辦2金1銅.pdf",
+     "date": "2026-11-08",
+     "title": "跆拳道／全民運動跆拳道品勢錦標賽 世錦國手梁芷甯包辦2金1銅",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1ioqcZ3xfqSv1y2SEX9k_AvtgHpNC7-06",
+     "name": "2026.12.10柔道中正盃》林國祥、蘇恩立首度稱王　臺東體中2金1銅高男最強.pdf",
+     "date": "2026-12-10",
+     "title": "柔道中正盃》林國祥、蘇恩立首度稱王　臺東體中2金1銅高男最強",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1bp9PU2ixBtWx1PkLOb2WArxk_ICeSyHO",
+     "name": "2026.12.11柔道中正盃》枋寮高中奪國男團體金牌 明德高中衛冕高男冠軍.pdf",
+     "date": "2026-12-11",
+     "title": "柔道中正盃》枋寮高中奪國男團體金牌 明德高中衛冕高男冠軍",
+     "mime": "application/pdf"
+    },
+    {
+     "id": "1yYRZoZ3bHWgQ72ubbrQx5mXu2qHta-0G",
+     "name": "2026.12.12第9屆宏道獎頒獎典禮　李洋出席頒獎 (圖).pdf",
+     "date": "2026-12-12",
+     "title": "第9屆宏道獎頒獎典禮　李洋出席頒獎 (圖)",
+     "mime": "application/pdf"
+    }
+   ]
+  }
+ ]
+}
